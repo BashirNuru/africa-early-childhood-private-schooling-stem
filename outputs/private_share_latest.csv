@@ -1,0 +1,953 @@
+iso3,level,level_code,year,private_pct,continent,subregion,country
+ABW,Tertiary,ISCED11_5T8,2016,48.95046,Americas,Caribbean,Aruba
+AFG,Lower secondary,ISCED11_2,2019,5.79966,Asia,Southern Asia,Afghanistan
+AFG,Primary,ISCED11_1,2019,7.29868,Asia,Southern Asia,Afghanistan
+AFG,Tertiary,ISCED11_5T8,2020,53.66281000000001,Asia,Southern Asia,Afghanistan
+AFG,Upper secondary,ISCED11_3,2018,3.72001,Asia,Southern Asia,Afghanistan
+AGO,Lower secondary,ISCED11_2,2023,28.804869999999998,Africa,Middle Africa,Angola
+AGO,Pre-primary,ISCED11_02,2023,22.41447,Africa,Middle Africa,Angola
+AGO,Primary,ISCED11_1,2023,18.1488,Africa,Middle Africa,Angola
+AGO,Tertiary,ISCED11_5T8,2024,68.41956,Africa,Middle Africa,Angola
+AGO,Upper secondary,ISCED11_3,2023,41.51323,Africa,Middle Africa,Angola
+AIA,Lower secondary,ISCED11_2,2019,6.54952,Americas,Caribbean,Anguilla
+AIA,Pre-primary,ISCED11_02,2022,100.0,Americas,Caribbean,Anguilla
+AIA,Primary,ISCED11_1,2022,5.80789,Americas,Caribbean,Anguilla
+AIA,Upper secondary,ISCED11_3,2019,0.0,Americas,Caribbean,Anguilla
+ALB,Lower secondary,ISCED11_2,2024,9.95102,Europe,Southern Europe,Albania
+ALB,Pre-primary,ISCED11_02,2024,14.559820000000002,Europe,Southern Europe,Albania
+ALB,Primary,ISCED11_1,2024,12.47298,Europe,Southern Europe,Albania
+ALB,Tertiary,ISCED11_5T8,2024,26.974999999999998,Europe,Southern Europe,Albania
+ALB,Upper secondary,ISCED11_3,2024,14.95177,Europe,Southern Europe,Albania
+AND,Lower secondary,ISCED11_2,2025,6.879390000000001,Europe,Southern Europe,Andorra
+AND,Pre-primary,ISCED11_02,2025,4.86371,Europe,Southern Europe,Andorra
+AND,Primary,ISCED11_1,2025,7.04698,Europe,Southern Europe,Andorra
+AND,Tertiary,ISCED11_5T8,2025,78.29525,Europe,Southern Europe,Andorra
+AND,Upper secondary,ISCED11_3,2025,4.72222,Europe,Southern Europe,Andorra
+ARE,Lower secondary,ISCED11_2,2024,75.86891,Asia,Western Asia,United Arab Emirates
+ARE,Pre-primary,ISCED11_02,2024,66.04068,Asia,Western Asia,United Arab Emirates
+ARE,Primary,ISCED11_1,2024,81.64242,Asia,Western Asia,United Arab Emirates
+ARE,Upper secondary,ISCED11_3,2024,60.24198,Asia,Western Asia,United Arab Emirates
+ARG,Lower secondary,ISCED11_2,2024,24.48737,Americas,South America,Argentina
+ARG,Pre-primary,ISCED11_02,2024,28.6745,Americas,South America,Argentina
+ARG,Primary,ISCED11_1,2024,26.055709999999998,Americas,South America,Argentina
+ARG,Tertiary,ISCED11_5T8,2024,24.09775,Americas,South America,Argentina
+ARG,Upper secondary,ISCED11_3,2024,27.924979999999998,Americas,South America,Argentina
+ARM,Lower secondary,ISCED11_2,2025,2.47261,Asia,Western Asia,Armenia
+ARM,Pre-primary,ISCED11_02,2025,2.4203,Asia,Western Asia,Armenia
+ARM,Primary,ISCED11_1,2025,3.3644399999999997,Asia,Western Asia,Armenia
+ARM,Tertiary,ISCED11_5T8,2025,14.997870000000002,Asia,Western Asia,Armenia
+ARM,Upper secondary,ISCED11_3,2025,4.09108,Asia,Western Asia,Armenia
+ATG,Lower secondary,ISCED11_2,2018,16.74562,Americas,Caribbean,Antigua and Barbuda
+ATG,Pre-primary,ISCED11_02,2018,95.26829,Americas,Caribbean,Antigua and Barbuda
+ATG,Primary,ISCED11_1,2018,48.76025,Americas,Caribbean,Antigua and Barbuda
+ATG,Upper secondary,ISCED11_3,2018,19.96001,Americas,Caribbean,Antigua and Barbuda
+AUS,Lower secondary,ISCED11_2,2024,43.81741,Oceania,Australia and New Zealand,Australia
+AUS,Pre-primary,ISCED11_02,2018,84.73423,Oceania,Australia and New Zealand,Australia
+AUS,Primary,ISCED11_1,2024,31.75302,Oceania,Australia and New Zealand,Australia
+AUS,Tertiary,ISCED11_5T8,2024,24.27715,Oceania,Australia and New Zealand,Australia
+AUS,Upper secondary,ISCED11_3,2024,53.21245999999999,Oceania,Australia and New Zealand,Australia
+AUT,Lower secondary,ISCED11_2,2024,10.35921,Europe,Western Europe,Austria
+AUT,Pre-primary,ISCED11_02,2024,27.516809999999996,Europe,Western Europe,Austria
+AUT,Primary,ISCED11_1,2024,6.01381,Europe,Western Europe,Austria
+AUT,Tertiary,ISCED11_5T8,2024,25.246999999999996,Europe,Western Europe,Austria
+AUT,Upper secondary,ISCED11_3,2024,11.98432,Europe,Western Europe,Austria
+AZE,Lower secondary,ISCED11_2,2025,1.30662,Asia,Western Asia,Azerbaijan
+AZE,Pre-primary,ISCED11_02,2025,3.76393,Asia,Western Asia,Azerbaijan
+AZE,Primary,ISCED11_1,2025,1.68221,Asia,Western Asia,Azerbaijan
+AZE,Tertiary,ISCED11_5T8,2025,12.0096,Asia,Western Asia,Azerbaijan
+AZE,Upper secondary,ISCED11_3,2025,10.61496,Asia,Western Asia,Azerbaijan
+BDI,Lower secondary,ISCED11_2,2025,5.58365,Africa,Eastern Africa,Burundi
+BDI,Pre-primary,ISCED11_02,2025,27.623019999999997,Africa,Eastern Africa,Burundi
+BDI,Primary,ISCED11_1,2025,3.12486,Africa,Eastern Africa,Burundi
+BDI,Tertiary,ISCED11_5T8,2024,75.05018,Africa,Eastern Africa,Burundi
+BDI,Upper secondary,ISCED11_3,2025,19.89054,Africa,Eastern Africa,Burundi
+BEL,Lower secondary,ISCED11_2,2024,61.10785,Europe,Western Europe,Belgium
+BEL,Pre-primary,ISCED11_02,2024,52.791529999999995,Europe,Western Europe,Belgium
+BEL,Primary,ISCED11_1,2024,53.97579999999999,Europe,Western Europe,Belgium
+BEL,Tertiary,ISCED11_5T8,2024,58.577389999999994,Europe,Western Europe,Belgium
+BEL,Upper secondary,ISCED11_3,2024,58.50673,Europe,Western Europe,Belgium
+BEN,Lower secondary,ISCED11_2,2022,19.65515,Africa,Western Africa,Benin
+BEN,Pre-primary,ISCED11_02,2022,32.09803,Africa,Western Africa,Benin
+BEN,Primary,ISCED11_1,2022,25.78262,Africa,Western Africa,Benin
+BEN,Tertiary,ISCED11_5T8,2022,22.43361,Africa,Western Africa,Benin
+BEN,Upper secondary,ISCED11_3,2022,24.42971,Africa,Western Africa,Benin
+BFA,Lower secondary,ISCED11_2,2025,36.81564,Africa,Western Africa,Burkina Faso
+BFA,Pre-primary,ISCED11_02,2025,63.20437,Africa,Western Africa,Burkina Faso
+BFA,Primary,ISCED11_1,2025,27.71235,Africa,Western Africa,Burkina Faso
+BFA,Tertiary,ISCED11_5T8,2025,22.79218,Africa,Western Africa,Burkina Faso
+BFA,Upper secondary,ISCED11_3,2025,47.13097,Africa,Western Africa,Burkina Faso
+BGD,Lower secondary,ISCED11_2,2020,95.49254,Asia,Southern Asia,Bangladesh
+BGD,Pre-primary,ISCED11_02,2020,55.23477,Asia,Southern Asia,Bangladesh
+BGD,Primary,ISCED11_1,2018,23.90352,Asia,Southern Asia,Bangladesh
+BGD,Tertiary,ISCED11_5T8,2023,34.61344,Asia,Southern Asia,Bangladesh
+BGD,Upper secondary,ISCED11_3,2017,90.59386,Asia,Southern Asia,Bangladesh
+BGR,Lower secondary,ISCED11_2,2024,3.40845,Europe,Eastern Europe,Bulgaria
+BGR,Pre-primary,ISCED11_02,2024,2.82629,Europe,Eastern Europe,Bulgaria
+BGR,Primary,ISCED11_1,2024,2.21984,Europe,Eastern Europe,Bulgaria
+BGR,Tertiary,ISCED11_5T8,2024,11.23829,Europe,Eastern Europe,Bulgaria
+BGR,Upper secondary,ISCED11_3,2024,3.46239,Europe,Eastern Europe,Bulgaria
+BHR,Lower secondary,ISCED11_2,2025,31.715110000000003,Asia,Western Asia,Bahrain
+BHR,Pre-primary,ISCED11_02,2025,100.0,Asia,Western Asia,Bahrain
+BHR,Primary,ISCED11_1,2025,38.25396,Asia,Western Asia,Bahrain
+BHR,Tertiary,ISCED11_5T8,2025,30.91278,Asia,Western Asia,Bahrain
+BHR,Upper secondary,ISCED11_3,2025,25.452350000000003,Asia,Western Asia,Bahrain
+BHS,Lower secondary,ISCED11_2,2025,35.17022,Americas,Caribbean,"Bahamas, The"
+BHS,Pre-primary,ISCED11_02,2025,50.10747,Americas,Caribbean,"Bahamas, The"
+BHS,Primary,ISCED11_1,2025,28.47263,Americas,Caribbean,"Bahamas, The"
+BHS,Upper secondary,ISCED11_3,2025,30.101840000000003,Americas,Caribbean,"Bahamas, The"
+BIH,Lower secondary,ISCED11_2,2025,1.72936,Europe,Southern Europe,Bosnia and Herzegovina
+BIH,Pre-primary,ISCED11_02,2025,35.76497,Europe,Southern Europe,Bosnia and Herzegovina
+BIH,Primary,ISCED11_1,2025,2.10014,Europe,Southern Europe,Bosnia and Herzegovina
+BIH,Tertiary,ISCED11_5T8,2025,25.55077,Europe,Southern Europe,Bosnia and Herzegovina
+BIH,Upper secondary,ISCED11_3,2025,5.03068,Europe,Southern Europe,Bosnia and Herzegovina
+BLR,Lower secondary,ISCED11_2,2025,0.10835999999999998,Europe,Eastern Europe,Belarus
+BLR,Pre-primary,ISCED11_02,2025,0.03642,Europe,Eastern Europe,Belarus
+BLR,Primary,ISCED11_1,2025,0.10354,Europe,Eastern Europe,Belarus
+BLR,Tertiary,ISCED11_5T8,2025,4.89384,Europe,Eastern Europe,Belarus
+BLR,Upper secondary,ISCED11_3,2025,1.9944799999999998,Europe,Eastern Europe,Belarus
+BLZ,Lower secondary,ISCED11_2,2025,68.10529,Americas,Central America,Belize
+BLZ,Pre-primary,ISCED11_02,2025,74.81252,Americas,Central America,Belize
+BLZ,Primary,ISCED11_1,2025,80.28976,Americas,Central America,Belize
+BLZ,Tertiary,ISCED11_5T8,2025,47.2373,Americas,Central America,Belize
+BLZ,Upper secondary,ISCED11_3,2025,59.05609,Americas,Central America,Belize
+BMU,Lower secondary,ISCED11_2,2023,57.408559999999994,Americas,Northern America,Bermuda
+BMU,Pre-primary,ISCED11_02,2023,48.93204,Americas,Northern America,Bermuda
+BMU,Primary,ISCED11_1,2023,44.00355,Americas,Northern America,Bermuda
+BMU,Tertiary,ISCED11_5T8,2023,0.0,Americas,Northern America,Bermuda
+BMU,Upper secondary,ISCED11_3,2023,46.87333,Americas,Northern America,Bermuda
+BOL,Lower secondary,ISCED11_2,2025,10.76051,Americas,South America,Bolivia
+BOL,Pre-primary,ISCED11_02,2025,10.88357,Americas,South America,Bolivia
+BOL,Primary,ISCED11_1,2025,10.16016,Americas,South America,Bolivia
+BOL,Upper secondary,ISCED11_3,2025,11.86055,Americas,South America,Bolivia
+BRA,Lower secondary,ISCED11_2,2024,16.09284,Americas,South America,Brazil
+BRA,Pre-primary,ISCED11_02,2024,22.10366,Americas,South America,Brazil
+BRA,Primary,ISCED11_1,2024,19.13912,Americas,South America,Brazil
+BRA,Tertiary,ISCED11_5T8,2024,77.80061,Americas,South America,Brazil
+BRA,Upper secondary,ISCED11_3,2024,15.36036,Americas,South America,Brazil
+BRB,Lower secondary,ISCED11_2,2025,7.379529999999999,Americas,Caribbean,Barbados
+BRB,Pre-primary,ISCED11_02,2025,15.777830000000002,Americas,Caribbean,Barbados
+BRB,Primary,ISCED11_1,2025,13.08689,Americas,Caribbean,Barbados
+BRB,Upper secondary,ISCED11_3,2025,7.19794,Americas,Caribbean,Barbados
+BRN,Lower secondary,ISCED11_2,2020,17.99387,Asia,South-eastern Asia,Brunei Darussalam
+BRN,Pre-primary,ISCED11_02,2020,77.11871,Asia,South-eastern Asia,Brunei Darussalam
+BRN,Primary,ISCED11_1,2020,41.18893,Asia,South-eastern Asia,Brunei Darussalam
+BRN,Tertiary,ISCED11_5T8,2023,11.06088,Asia,South-eastern Asia,Brunei Darussalam
+BRN,Upper secondary,ISCED11_3,2020,16.96429,Asia,South-eastern Asia,Brunei Darussalam
+BTN,Lower secondary,ISCED11_2,2020,1.39123,Asia,Southern Asia,Bhutan
+BTN,Pre-primary,ISCED11_02,2020,13.74455,Asia,Southern Asia,Bhutan
+BTN,Primary,ISCED11_1,2020,3.6531600000000006,Asia,Southern Asia,Bhutan
+BTN,Tertiary,ISCED11_5T8,2024,28.06941,Asia,Southern Asia,Bhutan
+BTN,Upper secondary,ISCED11_3,2018,33.54673,Asia,Southern Asia,Bhutan
+BWA,Primary,ISCED11_1,2021,6.93809,Africa,Southern Africa,Botswana
+BWA,Tertiary,ISCED11_5T8,2023,26.62799,Africa,Southern Africa,Botswana
+BWA,Upper secondary,ISCED11_3,2021,13.82624,Africa,Southern Africa,Botswana
+CAF,Lower secondary,ISCED11_2,2017,24.65419,Africa,Middle Africa,Central African Republic
+CAF,Pre-primary,ISCED11_02,2017,66.21027,Africa,Middle Africa,Central African Republic
+CAF,Primary,ISCED11_1,2016,16.73034,Africa,Middle Africa,Central African Republic
+CAF,Upper secondary,ISCED11_3,2017,19.55272,Africa,Middle Africa,Central African Republic
+CAN,Lower secondary,ISCED11_2,2024,9.17524,Americas,Northern America,Canada
+CAN,Pre-primary,ISCED11_02,2024,8.06988,Americas,Northern America,Canada
+CAN,Primary,ISCED11_1,2024,6.73175,Americas,Northern America,Canada
+CAN,Tertiary,ISCED11_5T8,2024,0.0,Americas,Northern America,Canada
+CAN,Upper secondary,ISCED11_3,2024,8.21789,Americas,Northern America,Canada
+CHE,Lower secondary,ISCED11_2,2024,8.40862,Europe,Western Europe,Switzerland
+CHE,Pre-primary,ISCED11_02,2024,5.03959,Europe,Western Europe,Switzerland
+CHE,Primary,ISCED11_1,2024,5.52801,Europe,Western Europe,Switzerland
+CHE,Tertiary,ISCED11_5T8,2024,15.891939999999998,Europe,Western Europe,Switzerland
+CHE,Upper secondary,ISCED11_3,2024,13.84375,Europe,Western Europe,Switzerland
+CHL,Lower secondary,ISCED11_2,2024,61.14529000000001,Americas,South America,Chile
+CHL,Pre-primary,ISCED11_02,2024,63.91787,Americas,South America,Chile
+CHL,Primary,ISCED11_1,2024,63.5361,Americas,South America,Chile
+CHL,Tertiary,ISCED11_5T8,2024,83.8831,Americas,South America,Chile
+CHL,Upper secondary,ISCED11_3,2024,64.29994,Americas,South America,Chile
+CHN,Lower secondary,ISCED11_2,2025,9.15137,Asia,Eastern Asia,China
+CHN,Pre-primary,ISCED11_02,2025,42.07283,Asia,Eastern Asia,China
+CHN,Primary,ISCED11_1,2025,5.76988,Asia,Eastern Asia,China
+CHN,Tertiary,ISCED11_5T8,2025,17.09977,Asia,Eastern Asia,China
+CHN,Upper secondary,ISCED11_3,2025,18.16804,Asia,Eastern Asia,China
+CIV,Lower secondary,ISCED11_2,2025,61.17253,Africa,Western Africa,Côte d’Ivoire
+CIV,Pre-primary,ISCED11_02,2025,26.14415,Africa,Western Africa,Côte d’Ivoire
+CIV,Primary,ISCED11_1,2025,21.29387,Africa,Western Africa,Côte d’Ivoire
+CIV,Tertiary,ISCED11_5T8,2025,55.37642,Africa,Western Africa,Côte d’Ivoire
+CIV,Upper secondary,ISCED11_3,2025,70.86095,Africa,Western Africa,Côte d’Ivoire
+CMR,Lower secondary,ISCED11_2,2023,29.12182,Africa,Middle Africa,Cameroon
+CMR,Pre-primary,ISCED11_02,2025,73.82637,Africa,Middle Africa,Cameroon
+CMR,Primary,ISCED11_1,2025,27.31016,Africa,Middle Africa,Cameroon
+CMR,Tertiary,ISCED11_5T8,2024,40.4395,Africa,Middle Africa,Cameroon
+CMR,Upper secondary,ISCED11_3,2023,33.19386,Africa,Middle Africa,Cameroon
+COD,Lower secondary,ISCED11_2,2024,19.39295,Africa,Middle Africa,"Congo, Dem. Rep."
+COD,Pre-primary,ISCED11_02,2024,38.72057,Africa,Middle Africa,"Congo, Dem. Rep."
+COD,Primary,ISCED11_1,2024,11.04582,Africa,Middle Africa,"Congo, Dem. Rep."
+COD,Tertiary,ISCED11_5T8,2020,28.39547,Africa,Middle Africa,"Congo, Dem. Rep."
+COD,Upper secondary,ISCED11_3,2021,22.38623,Africa,Middle Africa,"Congo, Dem. Rep."
+COG,Pre-primary,ISCED11_02,2018,83.5522,Africa,Middle Africa,"Congo, Rep."
+COG,Primary,ISCED11_1,2018,42.6655,Africa,Middle Africa,"Congo, Rep."
+COG,Tertiary,ISCED11_5T8,2023,33.05225,Africa,Middle Africa,"Congo, Rep."
+COK,Lower secondary,ISCED11_2,2025,26.83142,Oceania,Polynesia,Cook Islands
+COK,Pre-primary,ISCED11_02,2025,31.02493,Oceania,Polynesia,Cook Islands
+COK,Primary,ISCED11_1,2025,28.14103,Oceania,Polynesia,Cook Islands
+COK,Tertiary,ISCED11_5T8,2025,100.0,Oceania,Polynesia,Cook Islands
+COK,Upper secondary,ISCED11_3,2025,5.94406,Oceania,Polynesia,Cook Islands
+COL,Lower secondary,ISCED11_2,2024,16.52363,Americas,South America,Colombia
+COL,Pre-primary,ISCED11_02,2024,17.11243,Americas,South America,Colombia
+COL,Primary,ISCED11_1,2024,18.0216,Americas,South America,Colombia
+COL,Tertiary,ISCED11_5T8,2024,45.11085,Americas,South America,Colombia
+COL,Upper secondary,ISCED11_3,2024,26.120509999999996,Americas,South America,Colombia
+COM,Lower secondary,ISCED11_2,2018,50.54871,Africa,Eastern Africa,Comoros
+COM,Pre-primary,ISCED11_02,2018,51.59143,Africa,Eastern Africa,Comoros
+COM,Primary,ISCED11_1,2018,18.58983,Africa,Eastern Africa,Comoros
+COM,Upper secondary,ISCED11_3,2018,64.88666,Africa,Eastern Africa,Comoros
+CPV,Lower secondary,ISCED11_2,2023,3.72173,Africa,Western Africa,Cabo Verde
+CPV,Pre-primary,ISCED11_02,2023,61.28126,Africa,Western Africa,Cabo Verde
+CPV,Primary,ISCED11_1,2023,2.31469,Africa,Western Africa,Cabo Verde
+CPV,Tertiary,ISCED11_5T8,2018,55.74234,Africa,Western Africa,Cabo Verde
+CPV,Upper secondary,ISCED11_3,2023,9.84968,Africa,Western Africa,Cabo Verde
+CRI,Lower secondary,ISCED11_2,2024,9.98786,Americas,Central America,Costa Rica
+CRI,Pre-primary,ISCED11_02,2024,12.64173,Americas,Central America,Costa Rica
+CRI,Primary,ISCED11_1,2024,9.98922,Americas,Central America,Costa Rica
+CRI,Tertiary,ISCED11_5T8,2023,0.0,Americas,Central America,Costa Rica
+CRI,Upper secondary,ISCED11_3,2024,8.3636,Americas,Central America,Costa Rica
+CUB,Lower secondary,ISCED11_2,2025,0.0,Americas,Caribbean,Cuba
+CUB,Pre-primary,ISCED11_02,2025,0.0,Americas,Caribbean,Cuba
+CUB,Primary,ISCED11_1,2025,0.0,Americas,Caribbean,Cuba
+CUB,Tertiary,ISCED11_5T8,2024,0.0,Americas,Caribbean,Cuba
+CUB,Upper secondary,ISCED11_3,2025,0.0,Americas,Caribbean,Cuba
+CUW,Lower secondary,ISCED11_2,2025,0.0,Americas,Caribbean,Curaçao
+CUW,Pre-primary,ISCED11_02,2025,0.0,Americas,Caribbean,Curaçao
+CUW,Primary,ISCED11_1,2025,0.0,Americas,Caribbean,Curaçao
+CUW,Upper secondary,ISCED11_3,2025,0.0,Americas,Caribbean,Curaçao
+CYM,Lower secondary,ISCED11_2,2025,40.08529,Americas,Caribbean,Cayman Islands
+CYM,Pre-primary,ISCED11_02,2025,78.42466,Americas,Caribbean,Cayman Islands
+CYM,Primary,ISCED11_1,2025,45.8427,Americas,Caribbean,Cayman Islands
+CYM,Upper secondary,ISCED11_3,2025,29.149589999999996,Americas,Caribbean,Cayman Islands
+CYP,Lower secondary,ISCED11_2,2024,21.53028,Asia,Western Asia,Cyprus
+CYP,Pre-primary,ISCED11_02,2024,51.60983,Asia,Western Asia,Cyprus
+CYP,Primary,ISCED11_1,2024,14.05373,Asia,Western Asia,Cyprus
+CYP,Tertiary,ISCED11_5T8,2024,74.47702,Asia,Western Asia,Cyprus
+CYP,Upper secondary,ISCED11_3,2024,23.22116,Asia,Western Asia,Cyprus
+CZE,Lower secondary,ISCED11_2,2024,4.6205,Europe,Eastern Europe,Czechia
+CZE,Pre-primary,ISCED11_02,2024,4.70534,Europe,Eastern Europe,Czechia
+CZE,Primary,ISCED11_1,2024,4.22701,Europe,Eastern Europe,Czechia
+CZE,Tertiary,ISCED11_5T8,2024,10.34619,Europe,Eastern Europe,Czechia
+CZE,Upper secondary,ISCED11_3,2024,17.55991,Europe,Eastern Europe,Czechia
+DEU,Lower secondary,ISCED11_2,2024,10.63711,Europe,Western Europe,Germany
+DEU,Pre-primary,ISCED11_02,2024,64.28388,Europe,Western Europe,Germany
+DEU,Primary,ISCED11_1,2024,5.1284,Europe,Western Europe,Germany
+DEU,Tertiary,ISCED11_5T8,2024,18.14447,Europe,Western Europe,Germany
+DEU,Upper secondary,ISCED11_3,2024,8.5783,Europe,Western Europe,Germany
+DJI,Lower secondary,ISCED11_2,2023,10.49022,Africa,Eastern Africa,Djibouti
+DJI,Pre-primary,ISCED11_02,2023,59.27165999999999,Africa,Eastern Africa,Djibouti
+DJI,Primary,ISCED11_1,2023,13.69199,Africa,Eastern Africa,Djibouti
+DJI,Upper secondary,ISCED11_3,2023,13.039159999999999,Africa,Eastern Africa,Djibouti
+DMA,Lower secondary,ISCED11_2,2023,33.94431,Americas,Caribbean,Dominica
+DMA,Pre-primary,ISCED11_02,2023,72.10332,Americas,Caribbean,Dominica
+DMA,Primary,ISCED11_1,2023,40.44398,Americas,Caribbean,Dominica
+DMA,Upper secondary,ISCED11_3,2023,34.5079,Americas,Caribbean,Dominica
+DNK,Lower secondary,ISCED11_2,2024,31.4292,Europe,Northern Europe,Denmark
+DNK,Pre-primary,ISCED11_02,2024,22.05003,Europe,Northern Europe,Denmark
+DNK,Primary,ISCED11_1,2024,18.54788,Europe,Northern Europe,Denmark
+DNK,Tertiary,ISCED11_5T8,2024,0.45719999999999994,Europe,Northern Europe,Denmark
+DNK,Upper secondary,ISCED11_3,2024,2.34605,Europe,Northern Europe,Denmark
+DOM,Lower secondary,ISCED11_2,2025,18.5983,Americas,Caribbean,Dominican Republic
+DOM,Pre-primary,ISCED11_02,2025,41.21009,Americas,Caribbean,Dominican Republic
+DOM,Primary,ISCED11_1,2025,21.54607,Americas,Caribbean,Dominican Republic
+DOM,Tertiary,ISCED11_5T8,2025,59.535579999999996,Americas,Caribbean,Dominican Republic
+DOM,Upper secondary,ISCED11_3,2025,20.49565,Americas,Caribbean,Dominican Republic
+DZA,Lower secondary,ISCED11_2,2025,2.02347,Africa,Northern Africa,Algeria
+DZA,Pre-primary,ISCED11_02,2025,1.20483,Africa,Northern Africa,Algeria
+DZA,Primary,ISCED11_1,2025,1.9593199999999997,Africa,Northern Africa,Algeria
+DZA,Tertiary,ISCED11_5T8,2025,1.13814,Africa,Northern Africa,Algeria
+DZA,Upper secondary,ISCED11_3,2025,2.01818,Africa,Northern Africa,Algeria
+ECU,Lower secondary,ISCED11_2,2025,27.228279999999998,Americas,South America,Ecuador
+ECU,Pre-primary,ISCED11_02,2025,26.48001,Americas,South America,Ecuador
+ECU,Primary,ISCED11_1,2025,26.02916,Americas,South America,Ecuador
+ECU,Tertiary,ISCED11_5T8,2024,43.6265,Americas,South America,Ecuador
+ECU,Upper secondary,ISCED11_3,2025,27.687100000000004,Americas,South America,Ecuador
+EGY,Lower secondary,ISCED11_2,2024,7.015010000000001,Africa,Northern Africa,"Egypt, Arab Rep."
+EGY,Pre-primary,ISCED11_02,2024,22.38217,Africa,Northern Africa,"Egypt, Arab Rep."
+EGY,Primary,ISCED11_1,2024,8.54125,Africa,Northern Africa,"Egypt, Arab Rep."
+EGY,Tertiary,ISCED11_5T8,2025,33.13321,Africa,Northern Africa,"Egypt, Arab Rep."
+EGY,Upper secondary,ISCED11_3,2024,21.22102,Africa,Northern Africa,"Egypt, Arab Rep."
+ERI,Lower secondary,ISCED11_2,2018,8.30599,Africa,Eastern Africa,Eritrea
+ERI,Pre-primary,ISCED11_02,2022,43.81505,Africa,Eastern Africa,Eritrea
+ERI,Primary,ISCED11_1,2018,10.64265,Africa,Eastern Africa,Eritrea
+ERI,Tertiary,ISCED11_5T8,2016,0.0,Africa,Eastern Africa,Eritrea
+ERI,Upper secondary,ISCED11_3,2018,5.77935,Africa,Eastern Africa,Eritrea
+ESP,Lower secondary,ISCED11_2,2024,32.08993,Europe,Southern Europe,Spain
+ESP,Pre-primary,ISCED11_02,2024,32.47751,Europe,Southern Europe,Spain
+ESP,Primary,ISCED11_1,2024,31.710820000000002,Europe,Southern Europe,Spain
+ESP,Tertiary,ISCED11_5T8,2024,29.85965,Europe,Southern Europe,Spain
+ESP,Upper secondary,ISCED11_3,2024,30.65731,Europe,Southern Europe,Spain
+EST,Lower secondary,ISCED11_2,2024,6.40237,Europe,Northern Europe,Estonia
+EST,Primary,ISCED11_1,2024,7.572329999999999,Europe,Northern Europe,Estonia
+EST,Tertiary,ISCED11_5T8,2024,5.3134,Europe,Northern Europe,Estonia
+EST,Upper secondary,ISCED11_3,2024,4.64274,Europe,Northern Europe,Estonia
+ETH,Lower secondary,ISCED11_2,2017,4.68964,Africa,Eastern Africa,Ethiopia
+ETH,Pre-primary,ISCED11_02,2024,25.65713,Africa,Eastern Africa,Ethiopia
+ETH,Primary,ISCED11_1,2021,4.42824,Africa,Eastern Africa,Ethiopia
+ETH,Upper secondary,ISCED11_3,2015,15.07528,Africa,Eastern Africa,Ethiopia
+FIN,Lower secondary,ISCED11_2,2024,5.86762,Europe,Northern Europe,Finland
+FIN,Pre-primary,ISCED11_02,2024,14.01769,Europe,Northern Europe,Finland
+FIN,Primary,ISCED11_1,2024,1.77276,Europe,Northern Europe,Finland
+FIN,Tertiary,ISCED11_5T8,2024,50.002069999999996,Europe,Northern Europe,Finland
+FIN,Upper secondary,ISCED11_3,2024,23.07554,Europe,Northern Europe,Finland
+FJI,Lower secondary,ISCED11_2,2020,0.0,Oceania,Melanesia,Fiji
+FJI,Pre-primary,ISCED11_02,2020,0.0,Oceania,Melanesia,Fiji
+FJI,Primary,ISCED11_1,2020,0.0,Oceania,Melanesia,Fiji
+FJI,Upper secondary,ISCED11_3,2020,0.0,Oceania,Melanesia,Fiji
+FRA,Lower secondary,ISCED11_2,2024,22.42201,Europe,Western Europe,France
+FRA,Pre-primary,ISCED11_02,2024,14.1469,Europe,Western Europe,France
+FRA,Primary,ISCED11_1,2024,15.27075,Europe,Western Europe,France
+FRA,Tertiary,ISCED11_5T8,2024,27.4735,Europe,Western Europe,France
+FRA,Upper secondary,ISCED11_3,2024,30.811710000000005,Europe,Western Europe,France
+FSM,Lower secondary,ISCED11_2,2020,11.108,Oceania,Micronesia,"Micronesia, Fed. Sts."
+FSM,Pre-primary,ISCED11_02,2020,9.63436,Oceania,Micronesia,"Micronesia, Fed. Sts."
+FSM,Primary,ISCED11_1,2020,10.62085,Oceania,Micronesia,"Micronesia, Fed. Sts."
+GAB,Lower secondary,ISCED11_2,2019,32.69967,Africa,Middle Africa,Gabon
+GAB,Pre-primary,ISCED11_02,2019,67.88822,Africa,Middle Africa,Gabon
+GAB,Primary,ISCED11_1,2024,46.10698,Africa,Middle Africa,Gabon
+GAB,Upper secondary,ISCED11_3,2019,43.55312,Africa,Middle Africa,Gabon
+GBR,Lower secondary,ISCED11_2,2024,73.88535,Europe,Northern Europe,United Kingdom
+GBR,Pre-primary,ISCED11_02,2024,60.02477,Europe,Northern Europe,United Kingdom
+GBR,Primary,ISCED11_1,2024,39.96206,Europe,Northern Europe,United Kingdom
+GBR,Tertiary,ISCED11_5T8,2024,100.0,Europe,Northern Europe,United Kingdom
+GBR,Upper secondary,ISCED11_3,2024,81.5606,Europe,Northern Europe,United Kingdom
+GEO,Lower secondary,ISCED11_2,2025,9.96958,Asia,Western Asia,Georgia
+GEO,Primary,ISCED11_1,2025,11.88184,Asia,Western Asia,Georgia
+GEO,Tertiary,ISCED11_5T8,2025,42.08425,Asia,Western Asia,Georgia
+GEO,Upper secondary,ISCED11_3,2025,11.8698,Asia,Western Asia,Georgia
+GHA,Lower secondary,ISCED11_2,2024,22.91776,Africa,Western Africa,Ghana
+GHA,Pre-primary,ISCED11_02,2024,34.59982,Africa,Western Africa,Ghana
+GHA,Primary,ISCED11_1,2022,28.40468,Africa,Western Africa,Ghana
+GHA,Tertiary,ISCED11_5T8,2024,11.41979,Africa,Western Africa,Ghana
+GHA,Upper secondary,ISCED11_3,2024,3.8427,Africa,Western Africa,Ghana
+GIB,Lower secondary,ISCED11_2,2024,11.5894,Europe,Southern Europe,Gibraltar
+GIB,Pre-primary,ISCED11_02,2024,26.136359999999996,Europe,Southern Europe,Gibraltar
+GIB,Primary,ISCED11_1,2024,7.695100000000001,Europe,Southern Europe,Gibraltar
+GIB,Upper secondary,ISCED11_3,2024,10.16791,Europe,Southern Europe,Gibraltar
+GIN,Pre-primary,ISCED11_02,2020,99.67615,Africa,Western Africa,Guinea
+GIN,Primary,ISCED11_1,2020,35.47402,Africa,Western Africa,Guinea
+GMB,Lower secondary,ISCED11_2,2021,24.22679,Africa,Western Africa,"Gambia, The"
+GMB,Pre-primary,ISCED11_02,2021,71.6859,Africa,Western Africa,"Gambia, The"
+GMB,Primary,ISCED11_1,2021,33.37079,Africa,Western Africa,"Gambia, The"
+GMB,Tertiary,ISCED11_5T8,2024,45.3249,Africa,Western Africa,"Gambia, The"
+GMB,Upper secondary,ISCED11_3,2021,22.59424,Africa,Western Africa,"Gambia, The"
+GNB,Lower secondary,ISCED11_2,2024,38.61604,Africa,Western Africa,Guinea-Bissau
+GNB,Pre-primary,ISCED11_02,2024,68.6287,Africa,Western Africa,Guinea-Bissau
+GNB,Primary,ISCED11_1,2024,38.16964,Africa,Western Africa,Guinea-Bissau
+GNQ,Lower secondary,ISCED11_2,2015,64.40226,Africa,Middle Africa,Equatorial Guinea
+GNQ,Pre-primary,ISCED11_02,2015,56.26326,Africa,Middle Africa,Equatorial Guinea
+GNQ,Primary,ISCED11_1,2015,58.66631999999999,Africa,Middle Africa,Equatorial Guinea
+GRC,Lower secondary,ISCED11_2,2024,6.60261,Europe,Southern Europe,Greece
+GRC,Pre-primary,ISCED11_02,2024,14.398549999999998,Europe,Southern Europe,Greece
+GRC,Primary,ISCED11_1,2024,7.67216,Europe,Southern Europe,Greece
+GRC,Tertiary,ISCED11_5T8,2024,0.0,Europe,Southern Europe,Greece
+GRC,Upper secondary,ISCED11_3,2024,5.42853,Europe,Southern Europe,Greece
+GRD,Lower secondary,ISCED11_2,2023,0.01901,Americas,Caribbean,Grenada
+GRD,Pre-primary,ISCED11_02,2023,6.35636,Americas,Caribbean,Grenada
+GRD,Primary,ISCED11_1,2023,3.55378,Americas,Caribbean,Grenada
+GRD,Tertiary,ISCED11_5T8,2018,100.0,Americas,Caribbean,Grenada
+GRD,Upper secondary,ISCED11_3,2023,0.03391,Americas,Caribbean,Grenada
+GTM,Lower secondary,ISCED11_2,2025,55.48676999999999,Americas,Central America,Guatemala
+GTM,Pre-primary,ISCED11_02,2025,13.00272,Americas,Central America,Guatemala
+GTM,Primary,ISCED11_1,2025,12.48676,Americas,Central America,Guatemala
+GTM,Tertiary,ISCED11_5T8,2023,56.178700000000006,Americas,Central America,Guatemala
+GTM,Upper secondary,ISCED11_3,2025,76.29239,Americas,Central America,Guatemala
+GUY,Lower secondary,ISCED11_2,2023,6.26632,Americas,South America,Guyana
+GUY,Pre-primary,ISCED11_02,2023,10.8394,Americas,South America,Guyana
+GUY,Primary,ISCED11_1,2023,11.11745,Americas,South America,Guyana
+GUY,Upper secondary,ISCED11_3,2023,10.288,Americas,South America,Guyana
+HKG,Lower secondary,ISCED11_2,2025,22.74252,Asia,Eastern Asia,"Hong Kong SAR, China"
+HKG,Pre-primary,ISCED11_02,2025,98.25081,Asia,Eastern Asia,"Hong Kong SAR, China"
+HKG,Primary,ISCED11_1,2025,21.37736,Asia,Eastern Asia,"Hong Kong SAR, China"
+HKG,Tertiary,ISCED11_5T8,2025,19.55707,Asia,Eastern Asia,"Hong Kong SAR, China"
+HKG,Upper secondary,ISCED11_3,2025,22.56509,Asia,Eastern Asia,"Hong Kong SAR, China"
+HND,Lower secondary,ISCED11_2,2025,24.61034,Americas,Central America,Honduras
+HND,Pre-primary,ISCED11_02,2025,13.434969999999998,Americas,Central America,Honduras
+HND,Primary,ISCED11_1,2025,12.43122,Americas,Central America,Honduras
+HND,Tertiary,ISCED11_5T8,2025,57.33743,Americas,Central America,Honduras
+HND,Upper secondary,ISCED11_3,2025,32.96308,Americas,Central America,Honduras
+HRV,Lower secondary,ISCED11_2,2024,1.38526,Europe,Southern Europe,Croatia
+HRV,Pre-primary,ISCED11_02,2024,18.46066,Europe,Southern Europe,Croatia
+HRV,Primary,ISCED11_1,2024,1.36856,Europe,Southern Europe,Croatia
+HRV,Tertiary,ISCED11_5T8,2024,9.29293,Europe,Southern Europe,Croatia
+HRV,Upper secondary,ISCED11_3,2024,4.55862,Europe,Southern Europe,Croatia
+HUN,Lower secondary,ISCED11_2,2024,23.09588,Europe,Eastern Europe,Hungary
+HUN,Pre-primary,ISCED11_02,2024,14.844650000000001,Europe,Eastern Europe,Hungary
+HUN,Primary,ISCED11_1,2024,21.54919,Europe,Eastern Europe,Hungary
+HUN,Tertiary,ISCED11_5T8,2024,78.35697,Europe,Eastern Europe,Hungary
+HUN,Upper secondary,ISCED11_3,2024,30.68913,Europe,Eastern Europe,Hungary
+IDN,Lower secondary,ISCED11_2,2018,39.33812,Asia,South-eastern Asia,Indonesia
+IDN,Pre-primary,ISCED11_02,2018,94.61923,Asia,South-eastern Asia,Indonesia
+IDN,Primary,ISCED11_1,2018,22.85452,Asia,South-eastern Asia,Indonesia
+IDN,Tertiary,ISCED11_5T8,2023,48.20257,Asia,South-eastern Asia,Indonesia
+IDN,Upper secondary,ISCED11_3,2018,45.58134,Asia,South-eastern Asia,Indonesia
+IND,Lower secondary,ISCED11_2,2020,46.18586,Asia,Southern Asia,India
+IND,Pre-primary,ISCED11_02,2020,25.39246,Asia,Southern Asia,India
+IND,Primary,ISCED11_1,2020,45.12039,Asia,Southern Asia,India
+IND,Tertiary,ISCED11_5T8,2023,56.42341,Asia,Southern Asia,India
+IND,Upper secondary,ISCED11_3,2020,56.37808,Asia,Southern Asia,India
+IRL,Lower secondary,ISCED11_2,2022,0.0,Europe,Northern Europe,Ireland
+IRL,Pre-primary,ISCED11_02,2022,99.08197,Europe,Northern Europe,Ireland
+IRL,Primary,ISCED11_1,2022,0.9975000000000002,Europe,Northern Europe,Ireland
+IRL,Tertiary,ISCED11_5T8,2022,2.23313,Europe,Northern Europe,Ireland
+IRL,Upper secondary,ISCED11_3,2022,0.96094,Europe,Northern Europe,Ireland
+IRN,Lower secondary,ISCED11_2,2023,12.05209,Asia,Southern Asia,"Iran, Islamic Rep."
+IRN,Pre-primary,ISCED11_02,2020,98.03718,Asia,Southern Asia,"Iran, Islamic Rep."
+IRN,Primary,ISCED11_1,2023,15.196690000000002,Asia,Southern Asia,"Iran, Islamic Rep."
+IRN,Tertiary,ISCED11_5T8,2022,44.52017,Asia,Southern Asia,"Iran, Islamic Rep."
+IRN,Upper secondary,ISCED11_3,2023,12.60505,Asia,Southern Asia,"Iran, Islamic Rep."
+IRQ,Lower secondary,ISCED11_2,2026,6.433430000000001,Asia,Western Asia,Iraq
+IRQ,Pre-primary,ISCED11_02,2026,13.96048,Asia,Western Asia,Iraq
+IRQ,Primary,ISCED11_1,2026,6.16725,Asia,Western Asia,Iraq
+IRQ,Upper secondary,ISCED11_3,2026,8.25699,Asia,Western Asia,Iraq
+ISL,Lower secondary,ISCED11_2,2024,2.72485,Europe,Northern Europe,Iceland
+ISL,Pre-primary,ISCED11_02,2024,15.33136,Europe,Northern Europe,Iceland
+ISL,Primary,ISCED11_1,2024,3.31777,Europe,Northern Europe,Iceland
+ISL,Tertiary,ISCED11_5T8,2024,25.325609999999998,Europe,Northern Europe,Iceland
+ISL,Upper secondary,ISCED11_3,2024,23.5383,Europe,Northern Europe,Iceland
+ISR,Lower secondary,ISCED11_2,2024,18.41962,Asia,Western Asia,Israel
+ISR,Pre-primary,ISCED11_02,2024,36.02272,Asia,Western Asia,Israel
+ISR,Primary,ISCED11_1,2024,24.88517,Asia,Western Asia,Israel
+ISR,Tertiary,ISCED11_5T8,2024,83.647,Asia,Western Asia,Israel
+ISR,Upper secondary,ISCED11_3,2024,7.315480000000001,Asia,Western Asia,Israel
+ITA,Lower secondary,ISCED11_2,2024,4.13531,Europe,Southern Europe,Italy
+ITA,Pre-primary,ISCED11_02,2024,26.92641,Europe,Southern Europe,Italy
+ITA,Primary,ISCED11_1,2024,6.05597,Europe,Southern Europe,Italy
+ITA,Tertiary,ISCED11_5T8,2024,23.45951,Europe,Southern Europe,Italy
+ITA,Upper secondary,ISCED11_3,2024,9.9781,Europe,Southern Europe,Italy
+JAM,Lower secondary,ISCED11_2,2024,3.38901,Americas,Caribbean,Jamaica
+JAM,Pre-primary,ISCED11_02,2025,77.45452,Americas,Caribbean,Jamaica
+JAM,Primary,ISCED11_1,2025,17.00035,Americas,Caribbean,Jamaica
+JAM,Tertiary,ISCED11_5T8,2015,39.54009,Americas,Caribbean,Jamaica
+JAM,Upper secondary,ISCED11_3,2025,3.13437,Americas,Caribbean,Jamaica
+JOR,Lower secondary,ISCED11_2,2024,24.54797,Asia,Western Asia,Jordan
+JOR,Pre-primary,ISCED11_02,2024,57.66167999999999,Asia,Western Asia,Jordan
+JOR,Primary,ISCED11_1,2024,33.94627,Asia,Western Asia,Jordan
+JOR,Tertiary,ISCED11_5T8,2024,30.72292,Asia,Western Asia,Jordan
+JOR,Upper secondary,ISCED11_3,2024,14.84704,Asia,Western Asia,Jordan
+JPN,Lower secondary,ISCED11_2,2024,7.73571,Asia,Eastern Asia,Japan
+JPN,Pre-primary,ISCED11_02,2024,80.5736,Asia,Eastern Asia,Japan
+JPN,Primary,ISCED11_1,2024,1.30671,Asia,Eastern Asia,Japan
+JPN,Tertiary,ISCED11_5T8,2024,78.85263,Asia,Eastern Asia,Japan
+JPN,Upper secondary,ISCED11_3,2024,37.71727,Asia,Eastern Asia,Japan
+KAZ,Lower secondary,ISCED11_2,2020,0.96819,Asia,Central Asia,Kazakhstan
+KAZ,Pre-primary,ISCED11_02,2020,30.41881,Asia,Central Asia,Kazakhstan
+KAZ,Primary,ISCED11_1,2020,1.62721,Asia,Central Asia,Kazakhstan
+KAZ,Tertiary,ISCED11_5T8,2026,46.29034,Asia,Central Asia,Kazakhstan
+KAZ,Upper secondary,ISCED11_3,2020,16.05571,Asia,Central Asia,Kazakhstan
+KEN,Lower secondary,ISCED11_2,2016,14.002809999999998,Africa,Eastern Africa,Kenya
+KEN,Pre-primary,ISCED11_02,2016,32.97908,Africa,Eastern Africa,Kenya
+KEN,Tertiary,ISCED11_5T8,2017,18.98969,Africa,Eastern Africa,Kenya
+KGZ,Lower secondary,ISCED11_2,2020,2.57625,Asia,Central Asia,Kyrgyz Republic
+KGZ,Pre-primary,ISCED11_02,2021,4.2582,Asia,Central Asia,Kyrgyz Republic
+KGZ,Primary,ISCED11_1,2021,3.09883,Asia,Central Asia,Kyrgyz Republic
+KGZ,Tertiary,ISCED11_5T8,2024,14.09405,Asia,Central Asia,Kyrgyz Republic
+KGZ,Upper secondary,ISCED11_3,2021,5.32373,Asia,Central Asia,Kyrgyz Republic
+KHM,Lower secondary,ISCED11_2,2019,4.45443,Asia,South-eastern Asia,Cambodia
+KHM,Pre-primary,ISCED11_02,2020,20.00549,Asia,South-eastern Asia,Cambodia
+KHM,Primary,ISCED11_1,2019,5.6809,Asia,South-eastern Asia,Cambodia
+KHM,Tertiary,ISCED11_5T8,2019,68.1204,Asia,South-eastern Asia,Cambodia
+KIR,Lower secondary,ISCED11_2,2023,12.715590000000002,Oceania,Micronesia,Kiribati
+KIR,Pre-primary,ISCED11_02,2023,100.0,Oceania,Micronesia,Kiribati
+KIR,Primary,ISCED11_1,2023,0.0,Oceania,Micronesia,Kiribati
+KIR,Upper secondary,ISCED11_3,2023,81.4008,Oceania,Micronesia,Kiribati
+KNA,Lower secondary,ISCED11_2,2021,7.7851799999999995,Americas,Caribbean,St. Kitts and Nevis
+KNA,Pre-primary,ISCED11_02,2021,55.70881,Americas,Caribbean,St. Kitts and Nevis
+KNA,Primary,ISCED11_1,2021,23.71153,Americas,Caribbean,St. Kitts and Nevis
+KNA,Tertiary,ISCED11_5T8,2015,73.48917,Americas,Caribbean,St. Kitts and Nevis
+KNA,Upper secondary,ISCED11_3,2021,5.69159,Americas,Caribbean,St. Kitts and Nevis
+KOR,Lower secondary,ISCED11_2,2024,16.20932,Asia,Eastern Asia,"Korea, Rep."
+KOR,Pre-primary,ISCED11_02,2024,69.37123,Asia,Eastern Asia,"Korea, Rep."
+KOR,Primary,ISCED11_1,2024,1.7445100000000002,Asia,Eastern Asia,"Korea, Rep."
+KOR,Tertiary,ISCED11_5T8,2024,79.55133,Asia,Eastern Asia,"Korea, Rep."
+KOR,Upper secondary,ISCED11_3,2024,40.28878,Asia,Eastern Asia,"Korea, Rep."
+KWT,Pre-primary,ISCED11_02,2021,31.28781,Asia,Western Asia,Kuwait
+KWT,Primary,ISCED11_1,2021,38.42324,Asia,Western Asia,Kuwait
+KWT,Tertiary,ISCED11_5T8,2021,18.31911,Asia,Western Asia,Kuwait
+LAO,Lower secondary,ISCED11_2,2020,4.04353,Asia,South-eastern Asia,Lao PDR
+LAO,Pre-primary,ISCED11_02,2020,18.54505,Asia,South-eastern Asia,Lao PDR
+LAO,Primary,ISCED11_1,2020,7.35781,Asia,South-eastern Asia,Lao PDR
+LAO,Tertiary,ISCED11_5T8,2020,19.20029,Asia,South-eastern Asia,Lao PDR
+LAO,Upper secondary,ISCED11_3,2020,2.74682,Asia,South-eastern Asia,Lao PDR
+LBN,Lower secondary,ISCED11_2,2025,69.14649,Asia,Western Asia,Lebanon
+LBN,Pre-primary,ISCED11_02,2025,75.02061,Asia,Western Asia,Lebanon
+LBN,Primary,ISCED11_1,2025,72.97369,Asia,Western Asia,Lebanon
+LBN,Tertiary,ISCED11_5T8,2023,63.97113999999999,Asia,Western Asia,Lebanon
+LBN,Upper secondary,ISCED11_3,2025,60.81314,Asia,Western Asia,Lebanon
+LBR,Lower secondary,ISCED11_2,2020,65.05859,Africa,Western Africa,Liberia
+LBR,Pre-primary,ISCED11_02,2020,49.65745,Africa,Western Africa,Liberia
+LBR,Primary,ISCED11_1,2020,49.6295,Africa,Western Africa,Liberia
+LBR,Upper secondary,ISCED11_3,2020,73.8215,Africa,Western Africa,Liberia
+LCA,Lower secondary,ISCED11_2,2023,2.20197,Americas,Caribbean,St. Lucia
+LCA,Pre-primary,ISCED11_02,2022,87.78523,Americas,Caribbean,St. Lucia
+LCA,Primary,ISCED11_1,2023,6.0458,Americas,Caribbean,St. Lucia
+LCA,Tertiary,ISCED11_5T8,2023,22.89157,Americas,Caribbean,St. Lucia
+LCA,Upper secondary,ISCED11_3,2023,1.99052,Americas,Caribbean,St. Lucia
+LIE,Lower secondary,ISCED11_2,2021,5.53411,Europe,Western Europe,Liechtenstein
+LIE,Pre-primary,ISCED11_02,2021,2.51323,Europe,Western Europe,Liechtenstein
+LIE,Primary,ISCED11_1,2021,2.97379,Europe,Western Europe,Liechtenstein
+LIE,Tertiary,ISCED11_5T8,2021,100.0,Europe,Western Europe,Liechtenstein
+LIE,Upper secondary,ISCED11_3,2021,1.69287,Europe,Western Europe,Liechtenstein
+LKA,Lower secondary,ISCED11_2,2020,3.11461,Asia,Southern Asia,Sri Lanka
+LKA,Pre-primary,ISCED11_02,2020,80.17388,Asia,Southern Asia,Sri Lanka
+LKA,Primary,ISCED11_1,2020,3.1908499999999997,Asia,Southern Asia,Sri Lanka
+LKA,Tertiary,ISCED11_5T8,2023,14.30051,Asia,Southern Asia,Sri Lanka
+LSO,Lower secondary,ISCED11_2,2016,1.33242,Africa,Southern Africa,Lesotho
+LSO,Pre-primary,ISCED11_02,2016,26.38447,Africa,Southern Africa,Lesotho
+LSO,Primary,ISCED11_1,2022,3.75267,Africa,Southern Africa,Lesotho
+LSO,Tertiary,ISCED11_5T8,2018,18.19698,Africa,Southern Africa,Lesotho
+LSO,Upper secondary,ISCED11_3,2016,1.72084,Africa,Southern Africa,Lesotho
+LTU,Lower secondary,ISCED11_2,2024,7.07465,Europe,Northern Europe,Lithuania
+LTU,Pre-primary,ISCED11_02,2024,5.72383,Europe,Northern Europe,Lithuania
+LTU,Primary,ISCED11_1,2024,7.40465,Europe,Northern Europe,Lithuania
+LTU,Tertiary,ISCED11_5T8,2024,12.87322,Europe,Northern Europe,Lithuania
+LTU,Upper secondary,ISCED11_3,2024,3.63939,Europe,Northern Europe,Lithuania
+LUX,Lower secondary,ISCED11_2,2024,18.44876,Europe,Western Europe,Luxembourg
+LUX,Pre-primary,ISCED11_02,2024,20.95973,Europe,Western Europe,Luxembourg
+LUX,Primary,ISCED11_1,2024,10.28359,Europe,Western Europe,Luxembourg
+LUX,Tertiary,ISCED11_5T8,2024,0.0,Europe,Western Europe,Luxembourg
+LUX,Upper secondary,ISCED11_3,2024,19.23873,Europe,Western Europe,Luxembourg
+LVA,Lower secondary,ISCED11_2,2024,5.4565,Europe,Northern Europe,Latvia
+LVA,Pre-primary,ISCED11_02,2024,10.2914,Europe,Northern Europe,Latvia
+LVA,Primary,ISCED11_1,2024,4.15147,Europe,Northern Europe,Latvia
+LVA,Tertiary,ISCED11_5T8,2024,93.53257,Europe,Northern Europe,Latvia
+LVA,Upper secondary,ISCED11_3,2024,12.46373,Europe,Northern Europe,Latvia
+MAC,Lower secondary,ISCED11_2,2025,96.18681,Asia,Eastern Asia,"Macao SAR, China"
+MAC,Pre-primary,ISCED11_02,2025,96.49216,Asia,Eastern Asia,"Macao SAR, China"
+MAC,Primary,ISCED11_1,2025,96.28907,Asia,Eastern Asia,"Macao SAR, China"
+MAC,Tertiary,ISCED11_5T8,2025,60.4758,Asia,Eastern Asia,"Macao SAR, China"
+MAC,Upper secondary,ISCED11_3,2025,96.359,Asia,Eastern Asia,"Macao SAR, China"
+MAR,Lower secondary,ISCED11_2,2024,12.12119,Africa,Northern Africa,Morocco
+MAR,Pre-primary,ISCED11_02,2024,34.23189,Africa,Northern Africa,Morocco
+MAR,Primary,ISCED11_1,2024,18.26333,Africa,Northern Africa,Morocco
+MAR,Tertiary,ISCED11_5T8,2024,9.65861,Africa,Northern Africa,Morocco
+MAR,Upper secondary,ISCED11_3,2024,12.63735,Africa,Northern Africa,Morocco
+MCO,Lower secondary,ISCED11_2,2026,38.22744,Europe,Western Europe,Monaco
+MCO,Pre-primary,ISCED11_02,2026,36.49635,Europe,Western Europe,Monaco
+MCO,Primary,ISCED11_1,2026,38.38384,Europe,Western Europe,Monaco
+MCO,Tertiary,ISCED11_5T8,2026,83.09776,Europe,Western Europe,Monaco
+MCO,Upper secondary,ISCED11_3,2026,32.90283,Europe,Western Europe,Monaco
+MDA,Lower secondary,ISCED11_2,2025,2.22381,Europe,Eastern Europe,Moldova
+MDA,Pre-primary,ISCED11_02,2025,0.83793,Europe,Eastern Europe,Moldova
+MDA,Primary,ISCED11_1,2025,2.80236,Europe,Eastern Europe,Moldova
+MDA,Tertiary,ISCED11_5T8,2025,17.39464,Europe,Eastern Europe,Moldova
+MDA,Upper secondary,ISCED11_3,2025,5.83588,Europe,Eastern Europe,Moldova
+MDG,Lower secondary,ISCED11_2,2019,41.77076,Africa,Eastern Africa,Madagascar
+MDG,Pre-primary,ISCED11_02,2019,28.885759999999998,Africa,Eastern Africa,Madagascar
+MDG,Primary,ISCED11_1,2019,20.93518,Africa,Eastern Africa,Madagascar
+MDG,Tertiary,ISCED11_5T8,2024,24.38233,Africa,Eastern Africa,Madagascar
+MDG,Upper secondary,ISCED11_3,2019,46.82146,Africa,Eastern Africa,Madagascar
+MDV,Lower secondary,ISCED11_2,2019,2.41922,Asia,Southern Asia,Maldives
+MDV,Pre-primary,ISCED11_02,2024,18.79634,Asia,Southern Asia,Maldives
+MDV,Primary,ISCED11_1,2024,5.27799,Asia,Southern Asia,Maldives
+MDV,Tertiary,ISCED11_5T8,2019,49.32484,Asia,Southern Asia,Maldives
+MDV,Upper secondary,ISCED11_3,2019,17.42116,Asia,Southern Asia,Maldives
+MEX,Lower secondary,ISCED11_2,2024,9.36143,Americas,Central America,Mexico
+MEX,Pre-primary,ISCED11_02,2024,13.92188,Americas,Central America,Mexico
+MEX,Primary,ISCED11_1,2024,10.18123,Americas,Central America,Mexico
+MEX,Tertiary,ISCED11_5T8,2024,38.26701,Americas,Central America,Mexico
+MEX,Upper secondary,ISCED11_3,2024,15.0156,Americas,Central America,Mexico
+MHL,Lower secondary,ISCED11_2,2022,15.55384,Oceania,Micronesia,Marshall Islands
+MHL,Pre-primary,ISCED11_02,2022,25.236589999999996,Oceania,Micronesia,Marshall Islands
+MHL,Primary,ISCED11_1,2022,20.01641,Oceania,Micronesia,Marshall Islands
+MHL,Tertiary,ISCED11_5T8,2022,5.09317,Oceania,Micronesia,Marshall Islands
+MHL,Upper secondary,ISCED11_3,2022,30.953180000000003,Oceania,Micronesia,Marshall Islands
+MKD,Lower secondary,ISCED11_2,2023,0.92764,Europe,Southern Europe,North Macedonia
+MKD,Pre-primary,ISCED11_02,2023,3.8810900000000004,Europe,Southern Europe,North Macedonia
+MKD,Primary,ISCED11_1,2023,0.77754,Europe,Southern Europe,North Macedonia
+MKD,Tertiary,ISCED11_5T8,2023,23.57802,Europe,Southern Europe,North Macedonia
+MKD,Upper secondary,ISCED11_3,2023,2.7013,Europe,Southern Europe,North Macedonia
+MLI,Lower secondary,ISCED11_2,2023,36.91565,Africa,Western Africa,Mali
+MLI,Pre-primary,ISCED11_02,2023,56.60473,Africa,Western Africa,Mali
+MLI,Primary,ISCED11_1,2023,35.11796,Africa,Western Africa,Mali
+MLI,Tertiary,ISCED11_5T8,2015,9.092,Africa,Western Africa,Mali
+MLI,Upper secondary,ISCED11_3,2023,77.33419,Africa,Western Africa,Mali
+MLT,Lower secondary,ISCED11_2,2023,44.50361,Europe,Southern Europe,Malta
+MLT,Pre-primary,ISCED11_02,2023,27.091379999999997,Europe,Southern Europe,Malta
+MLT,Primary,ISCED11_1,2023,41.48562,Europe,Southern Europe,Malta
+MLT,Tertiary,ISCED11_5T8,2023,35.9326,Europe,Southern Europe,Malta
+MLT,Upper secondary,ISCED11_3,2023,29.70348,Europe,Southern Europe,Malta
+MMR,Lower secondary,ISCED11_2,2018,4.01304,Asia,South-eastern Asia,Myanmar
+MMR,Pre-primary,ISCED11_02,2018,32.57951,Asia,South-eastern Asia,Myanmar
+MMR,Primary,ISCED11_1,2018,4.92735,Asia,South-eastern Asia,Myanmar
+MMR,Tertiary,ISCED11_5T8,2018,0.0,Asia,South-eastern Asia,Myanmar
+MMR,Upper secondary,ISCED11_3,2018,9.83076,Asia,South-eastern Asia,Myanmar
+MNE,Lower secondary,ISCED11_2,2023,0.95335,Europe,Southern Europe,Montenegro
+MNE,Pre-primary,ISCED11_02,2023,4.88426,Europe,Southern Europe,Montenegro
+MNE,Primary,ISCED11_1,2023,1.21543,Europe,Southern Europe,Montenegro
+MNE,Tertiary,ISCED11_5T8,2023,29.06455,Europe,Southern Europe,Montenegro
+MNE,Upper secondary,ISCED11_3,2023,0.62169,Europe,Southern Europe,Montenegro
+MNG,Lower secondary,ISCED11_2,2019,6.51244,Asia,Eastern Asia,Mongolia
+MNG,Pre-primary,ISCED11_02,2019,15.000340000000001,Asia,Eastern Asia,Mongolia
+MNG,Primary,ISCED11_1,2019,6.37119,Asia,Eastern Asia,Mongolia
+MNG,Tertiary,ISCED11_5T8,2024,45.72138,Asia,Eastern Asia,Mongolia
+MNG,Upper secondary,ISCED11_3,2019,14.392079999999998,Asia,Eastern Asia,Mongolia
+MOZ,Lower secondary,ISCED11_2,2017,9.42366,Africa,Eastern Africa,Mozambique
+MOZ,Primary,ISCED11_1,2025,2.27779,Africa,Eastern Africa,Mozambique
+MOZ,Tertiary,ISCED11_5T8,2018,39.96728,Africa,Eastern Africa,Mozambique
+MOZ,Upper secondary,ISCED11_3,2017,21.14575,Africa,Eastern Africa,Mozambique
+MRT,Lower secondary,ISCED11_2,2025,31.90653,Africa,Western Africa,Mauritania
+MRT,Primary,ISCED11_1,2025,11.40432,Africa,Western Africa,Mauritania
+MRT,Tertiary,ISCED11_5T8,2020,3.22369,Africa,Western Africa,Mauritania
+MRT,Upper secondary,ISCED11_3,2020,31.50719,Africa,Western Africa,Mauritania
+MSR,Lower secondary,ISCED11_2,2019,0.0,Americas,Caribbean,Montserrat
+MSR,Pre-primary,ISCED11_02,2019,32.22222,Americas,Caribbean,Montserrat
+MSR,Primary,ISCED11_1,2019,44.74886,Americas,Caribbean,Montserrat
+MSR,Upper secondary,ISCED11_3,2019,0.0,Americas,Caribbean,Montserrat
+MUS,Lower secondary,ISCED11_2,2025,59.58192,Africa,Eastern Africa,Mauritius
+MUS,Pre-primary,ISCED11_02,2025,85.75494,Africa,Eastern Africa,Mauritius
+MUS,Primary,ISCED11_1,2025,43.68115,Africa,Eastern Africa,Mauritius
+MUS,Tertiary,ISCED11_5T8,2023,31.63282,Africa,Eastern Africa,Mauritius
+MUS,Upper secondary,ISCED11_3,2025,56.254369999999994,Africa,Eastern Africa,Mauritius
+MWI,Lower secondary,ISCED11_2,2018,6.91073,Africa,Eastern Africa,Malawi
+MWI,Pre-primary,ISCED11_02,2015,4.79436,Africa,Eastern Africa,Malawi
+MWI,Primary,ISCED11_1,2017,2.07403,Africa,Eastern Africa,Malawi
+MWI,Upper secondary,ISCED11_3,2019,20.34187,Africa,Eastern Africa,Malawi
+MYS,Lower secondary,ISCED11_2,2024,12.1081,Asia,South-eastern Asia,Malaysia
+MYS,Pre-primary,ISCED11_02,2024,31.018220000000003,Asia,South-eastern Asia,Malaysia
+MYS,Primary,ISCED11_1,2024,9.0185,Asia,South-eastern Asia,Malaysia
+MYS,Tertiary,ISCED11_5T8,2025,41.32575,Asia,South-eastern Asia,Malaysia
+MYS,Upper secondary,ISCED11_3,2021,14.89297,Asia,South-eastern Asia,Malaysia
+NAM,Lower secondary,ISCED11_2,2017,4.56187,Africa,Southern Africa,Namibia
+NAM,Pre-primary,ISCED11_02,2025,14.45855,Africa,Southern Africa,Namibia
+NAM,Primary,ISCED11_1,2018,5.92824,Africa,Southern Africa,Namibia
+NAM,Tertiary,ISCED11_5T8,2025,47.66318,Africa,Southern Africa,Namibia
+NER,Lower secondary,ISCED11_2,2025,15.795769999999997,Africa,Western Africa,Niger
+NER,Pre-primary,ISCED11_02,2025,13.19623,Africa,Western Africa,Niger
+NER,Primary,ISCED11_1,2025,4.57816,Africa,Western Africa,Niger
+NER,Tertiary,ISCED11_5T8,2019,39.00019,Africa,Western Africa,Niger
+NER,Upper secondary,ISCED11_3,2025,31.02753,Africa,Western Africa,Niger
+NGA,Lower secondary,ISCED11_2,2023,26.08166,Africa,Western Africa,Nigeria
+NGA,Pre-primary,ISCED11_02,2023,51.72272999999999,Africa,Western Africa,Nigeria
+NGA,Primary,ISCED11_1,2023,23.26803,Africa,Western Africa,Nigeria
+NGA,Upper secondary,ISCED11_3,2023,30.48305,Africa,Western Africa,Nigeria
+NIC,Lower secondary,ISCED11_2,2023,21.17499,Americas,Central America,Nicaragua
+NIC,Pre-primary,ISCED11_02,2023,12.97104,Americas,Central America,Nicaragua
+NIC,Primary,ISCED11_1,2023,15.91424,Americas,Central America,Nicaragua
+NIC,Tertiary,ISCED11_5T8,2023,26.5908,Americas,Central America,Nicaragua
+NIC,Upper secondary,ISCED11_3,2023,19.17497,Americas,Central America,Nicaragua
+NIU,Lower secondary,ISCED11_2,2024,0.0,Oceania,Polynesia,Niue
+NIU,Pre-primary,ISCED11_02,2024,0.0,Oceania,Polynesia,Niue
+NIU,Primary,ISCED11_1,2024,0.0,Oceania,Polynesia,Niue
+NIU,Upper secondary,ISCED11_3,2024,0.0,Oceania,Polynesia,Niue
+NLD,Lower secondary,ISCED11_2,2024,76.55013,Europe,Western Europe,Netherlands
+NLD,Pre-primary,ISCED11_02,2024,82.36596,Europe,Western Europe,Netherlands
+NLD,Primary,ISCED11_1,2024,74.37585,Europe,Western Europe,Netherlands
+NLD,Tertiary,ISCED11_5T8,2024,69.41426,Europe,Western Europe,Netherlands
+NLD,Upper secondary,ISCED11_3,2024,92.53144,Europe,Western Europe,Netherlands
+NOR,Lower secondary,ISCED11_2,2024,6.23384,Europe,Northern Europe,Norway
+NOR,Pre-primary,ISCED11_02,2024,47.91343,Europe,Northern Europe,Norway
+NOR,Primary,ISCED11_1,2024,4.11904,Europe,Northern Europe,Norway
+NOR,Tertiary,ISCED11_5T8,2024,17.90645,Europe,Northern Europe,Norway
+NOR,Upper secondary,ISCED11_3,2024,8.98753,Europe,Northern Europe,Norway
+NPL,Lower secondary,ISCED11_2,2020,23.96905,Asia,Southern Asia,Nepal
+NPL,Pre-primary,ISCED11_02,2020,47.46546,Asia,Southern Asia,Nepal
+NPL,Primary,ISCED11_1,2020,25.38115,Asia,Southern Asia,Nepal
+NPL,Tertiary,ISCED11_5T8,2024,30.16698,Asia,Southern Asia,Nepal
+NPL,Upper secondary,ISCED11_3,2020,23.57812,Asia,Southern Asia,Nepal
+NRU,Lower secondary,ISCED11_2,2023,0.0,Oceania,Polynesia,Naoero
+NRU,Pre-primary,ISCED11_02,2020,0.0,Oceania,Polynesia,Naoero
+NRU,Primary,ISCED11_1,2023,0.0,Oceania,Polynesia,Naoero
+NRU,Upper secondary,ISCED11_3,2023,0.0,Oceania,Polynesia,Naoero
+NZL,Lower secondary,ISCED11_2,2024,5.0965,Oceania,Australia and New Zealand,New Zealand
+NZL,Pre-primary,ISCED11_02,2024,98.99416,Oceania,Australia and New Zealand,New Zealand
+NZL,Primary,ISCED11_1,2024,2.20773,Oceania,Australia and New Zealand,New Zealand
+NZL,Tertiary,ISCED11_5T8,2024,9.98578,Oceania,Australia and New Zealand,New Zealand
+NZL,Upper secondary,ISCED11_3,2024,14.249020000000002,Oceania,Australia and New Zealand,New Zealand
+OMN,Lower secondary,ISCED11_2,2025,11.91423,Asia,Western Asia,Oman
+OMN,Pre-primary,ISCED11_02,2025,91.74589,Asia,Western Asia,Oman
+OMN,Primary,ISCED11_1,2025,16.4472,Asia,Western Asia,Oman
+OMN,Tertiary,ISCED11_5T8,2025,55.57905000000001,Asia,Western Asia,Oman
+OMN,Upper secondary,ISCED11_3,2025,10.76501,Asia,Western Asia,Oman
+PAK,Lower secondary,ISCED11_2,2025,46.08586,Asia,Southern Asia,Pakistan
+PAK,Pre-primary,ISCED11_02,2025,44.3393,Asia,Southern Asia,Pakistan
+PAK,Primary,ISCED11_1,2025,43.83974,Asia,Southern Asia,Pakistan
+PAK,Tertiary,ISCED11_5T8,2025,22.79135,Asia,Southern Asia,Pakistan
+PAK,Upper secondary,ISCED11_3,2025,45.94048,Asia,Southern Asia,Pakistan
+PAN,Lower secondary,ISCED11_2,2016,13.667090000000002,Americas,Central America,Panama
+PAN,Pre-primary,ISCED11_02,2025,14.76811,Americas,Central America,Panama
+PAN,Primary,ISCED11_1,2025,13.053020000000002,Americas,Central America,Panama
+PAN,Tertiary,ISCED11_5T8,2024,22.1326,Americas,Central America,Panama
+PAN,Upper secondary,ISCED11_3,2017,21.22496,Americas,Central America,Panama
+PER,Lower secondary,ISCED11_2,2024,30.926340000000003,Americas,South America,Peru
+PER,Pre-primary,ISCED11_02,2024,25.89644,Americas,South America,Peru
+PER,Primary,ISCED11_1,2024,29.40428,Americas,South America,Peru
+PER,Tertiary,ISCED11_5T8,2024,74.03217,Americas,South America,Peru
+PER,Upper secondary,ISCED11_3,2024,29.192210000000003,Americas,South America,Peru
+PHL,Lower secondary,ISCED11_2,2020,16.93038,Asia,South-eastern Asia,Philippines
+PHL,Pre-primary,ISCED11_02,2020,12.27675,Asia,South-eastern Asia,Philippines
+PHL,Primary,ISCED11_1,2020,9.4803,Asia,South-eastern Asia,Philippines
+PHL,Tertiary,ISCED11_5T8,2024,52.547140000000006,Asia,South-eastern Asia,Philippines
+PHL,Upper secondary,ISCED11_3,2020,42.49933,Asia,South-eastern Asia,Philippines
+PLW,Lower secondary,ISCED11_2,2021,21.14286,Oceania,Micronesia,Palau
+PLW,Pre-primary,ISCED11_02,2020,13.87833,Oceania,Micronesia,Palau
+PLW,Primary,ISCED11_1,2021,20.65217,Oceania,Micronesia,Palau
+PLW,Upper secondary,ISCED11_3,2021,38.68132,Oceania,Micronesia,Palau
+PNG,Lower secondary,ISCED11_2,2018,2.0595,Oceania,Melanesia,Papua New Guinea
+PNG,Pre-primary,ISCED11_02,2018,0.74874,Oceania,Melanesia,Papua New Guinea
+PNG,Primary,ISCED11_1,2018,1.24207,Oceania,Melanesia,Papua New Guinea
+PNG,Upper secondary,ISCED11_3,2018,7.5936900000000005,Oceania,Melanesia,Papua New Guinea
+POL,Lower secondary,ISCED11_2,2024,7.6789700000000005,Europe,Eastern Europe,Poland
+POL,Pre-primary,ISCED11_02,2024,28.23798,Europe,Eastern Europe,Poland
+POL,Primary,ISCED11_1,2024,8.07189,Europe,Eastern Europe,Poland
+POL,Tertiary,ISCED11_5T8,2024,36.56,Europe,Eastern Europe,Poland
+POL,Upper secondary,ISCED11_3,2024,14.97358,Europe,Eastern Europe,Poland
+PRI,Lower secondary,ISCED11_2,2023,23.76349,Americas,Caribbean,Puerto Rico
+PRI,Pre-primary,ISCED11_02,2023,30.561869999999995,Americas,Caribbean,Puerto Rico
+PRI,Primary,ISCED11_1,2023,29.16592,Americas,Caribbean,Puerto Rico
+PRI,Tertiary,ISCED11_5T8,2023,71.72524,Americas,Caribbean,Puerto Rico
+PRI,Upper secondary,ISCED11_3,2023,19.7791,Americas,Caribbean,Puerto Rico
+PRK,Lower secondary,ISCED11_2,2015,0.0,Asia,Eastern Asia,"Korea, Dem. People's Rep."
+PRK,Primary,ISCED11_1,2018,0.0,Asia,Eastern Asia,"Korea, Dem. People's Rep."
+PRK,Tertiary,ISCED11_5T8,2018,0.0,Asia,Eastern Asia,"Korea, Dem. People's Rep."
+PRK,Upper secondary,ISCED11_3,2018,0.0,Asia,Eastern Asia,"Korea, Dem. People's Rep."
+PRT,Lower secondary,ISCED11_2,2024,12.08348,Europe,Southern Europe,Portugal
+PRT,Pre-primary,ISCED11_02,2024,45.42757,Europe,Southern Europe,Portugal
+PRT,Primary,ISCED11_1,2024,13.33808,Europe,Southern Europe,Portugal
+PRT,Tertiary,ISCED11_5T8,2024,19.87839,Europe,Southern Europe,Portugal
+PRT,Upper secondary,ISCED11_3,2024,24.66595,Europe,Southern Europe,Portugal
+PRY,Lower secondary,ISCED11_2,2025,19.24021,Americas,South America,Paraguay
+PRY,Pre-primary,ISCED11_02,2025,25.50944,Americas,South America,Paraguay
+PRY,Primary,ISCED11_1,2025,21.15668,Americas,South America,Paraguay
+PRY,Upper secondary,ISCED11_3,2025,19.20793,Americas,South America,Paraguay
+PSE,Lower secondary,ISCED11_2,2025,17.28988,Asia,Western Asia,West Bank and Gaza
+PSE,Pre-primary,ISCED11_02,2025,89.09122,Asia,Western Asia,West Bank and Gaza
+PSE,Primary,ISCED11_1,2025,25.597409999999996,Asia,Western Asia,West Bank and Gaza
+PSE,Tertiary,ISCED11_5T8,2024,81.36915,Asia,Western Asia,West Bank and Gaza
+PSE,Upper secondary,ISCED11_3,2025,6.381039999999999,Asia,Western Asia,West Bank and Gaza
+QAT,Lower secondary,ISCED11_2,2025,57.47952000000001,Asia,Western Asia,Qatar
+QAT,Pre-primary,ISCED11_02,2025,85.26047,Asia,Western Asia,Qatar
+QAT,Primary,ISCED11_1,2025,66.19065,Asia,Western Asia,Qatar
+QAT,Tertiary,ISCED11_5T8,2025,25.371890000000004,Asia,Western Asia,Qatar
+QAT,Upper secondary,ISCED11_3,2025,48.89974,Asia,Western Asia,Qatar
+ROU,Lower secondary,ISCED11_2,2024,1.4775,Europe,Eastern Europe,Romania
+ROU,Pre-primary,ISCED11_02,2024,7.68742,Europe,Eastern Europe,Romania
+ROU,Primary,ISCED11_1,2024,2.26665,Europe,Eastern Europe,Romania
+ROU,Tertiary,ISCED11_5T8,2024,11.2902,Europe,Eastern Europe,Romania
+ROU,Upper secondary,ISCED11_3,2024,3.01107,Europe,Eastern Europe,Romania
+RUS,Lower secondary,ISCED11_2,2025,1.17854,Europe,Eastern Europe,Russian Federation
+RUS,Pre-primary,ISCED11_02,2019,1.55016,Europe,Eastern Europe,Russian Federation
+RUS,Primary,ISCED11_1,2025,1.53817,Europe,Eastern Europe,Russian Federation
+RUS,Tertiary,ISCED11_5T8,2025,15.01189,Europe,Eastern Europe,Russian Federation
+RUS,Upper secondary,ISCED11_3,2025,1.99213,Europe,Eastern Europe,Russian Federation
+RWA,Lower secondary,ISCED11_2,2025,5.32041,Africa,Eastern Africa,Rwanda
+RWA,Pre-primary,ISCED11_02,2025,15.23548,Africa,Eastern Africa,Rwanda
+RWA,Primary,ISCED11_1,2025,7.10417,Africa,Eastern Africa,Rwanda
+RWA,Tertiary,ISCED11_5T8,2025,70.40269,Africa,Eastern Africa,Rwanda
+RWA,Upper secondary,ISCED11_3,2025,21.57859,Africa,Eastern Africa,Rwanda
+SAU,Lower secondary,ISCED11_2,2025,18.18748,Asia,Western Asia,Saudi Arabia
+SAU,Pre-primary,ISCED11_02,2025,38.69166,Asia,Western Asia,Saudi Arabia
+SAU,Primary,ISCED11_1,2025,16.93329,Asia,Western Asia,Saudi Arabia
+SAU,Tertiary,ISCED11_5T8,2025,9.4711,Asia,Western Asia,Saudi Arabia
+SAU,Upper secondary,ISCED11_3,2025,18.24746,Asia,Western Asia,Saudi Arabia
+SDN,Lower secondary,ISCED11_2,2019,14.04725,Africa,Northern Africa,Sudan
+SDN,Pre-primary,ISCED11_02,2019,32.40873,Africa,Northern Africa,Sudan
+SDN,Primary,ISCED11_1,2019,10.60083,Africa,Northern Africa,Sudan
+SDN,Tertiary,ISCED11_5T8,2015,17.95041,Africa,Northern Africa,Sudan
+SDN,Upper secondary,ISCED11_3,2019,26.37348,Africa,Northern Africa,Sudan
+SEN,Lower secondary,ISCED11_2,2025,19.27877,Africa,Western Africa,Senegal
+SEN,Pre-primary,ISCED11_02,2025,38.79382,Africa,Western Africa,Senegal
+SEN,Primary,ISCED11_1,2025,19.74623,Africa,Western Africa,Senegal
+SEN,Tertiary,ISCED11_5T8,2025,19.25889,Africa,Western Africa,Senegal
+SEN,Upper secondary,ISCED11_3,2025,27.53105,Africa,Western Africa,Senegal
+SGP,Lower secondary,ISCED11_2,2024,5.55577,Asia,South-eastern Asia,Singapore
+SGP,Pre-primary,ISCED11_02,2024,90.71449,Asia,South-eastern Asia,Singapore
+SGP,Primary,ISCED11_1,2024,4.75097,Asia,South-eastern Asia,Singapore
+SGP,Tertiary,ISCED11_5T8,2024,19.43518,Asia,South-eastern Asia,Singapore
+SGP,Upper secondary,ISCED11_3,2024,6.57601,Asia,South-eastern Asia,Singapore
+SLB,Lower secondary,ISCED11_2,2019,27.46767,Oceania,Melanesia,Solomon Islands
+SLB,Pre-primary,ISCED11_02,2019,20.79413,Oceania,Melanesia,Solomon Islands
+SLB,Primary,ISCED11_1,2019,24.88937,Oceania,Melanesia,Solomon Islands
+SLE,Lower secondary,ISCED11_2,2021,8.14483,Africa,Western Africa,Sierra Leone
+SLE,Pre-primary,ISCED11_02,2021,29.47458,Africa,Western Africa,Sierra Leone
+SLE,Primary,ISCED11_1,2021,6.54564,Africa,Western Africa,Sierra Leone
+SLE,Upper secondary,ISCED11_3,2021,7.8072,Africa,Western Africa,Sierra Leone
+SLV,Lower secondary,ISCED11_2,2024,12.94626,Americas,Central America,El Salvador
+SLV,Pre-primary,ISCED11_02,2024,13.74514,Americas,Central America,El Salvador
+SLV,Primary,ISCED11_1,2024,11.91954,Americas,Central America,El Salvador
+SLV,Tertiary,ISCED11_5T8,2024,66.80412,Americas,Central America,El Salvador
+SLV,Upper secondary,ISCED11_3,2024,16.89671,Americas,Central America,El Salvador
+SMR,Lower secondary,ISCED11_2,2025,0.0,Europe,Southern Europe,San Marino
+SMR,Pre-primary,ISCED11_02,2025,0.0,Europe,Southern Europe,San Marino
+SMR,Primary,ISCED11_1,2025,0.0,Europe,Southern Europe,San Marino
+SMR,Tertiary,ISCED11_5T8,2025,0.0,Europe,Southern Europe,San Marino
+SMR,Upper secondary,ISCED11_3,2025,0.0,Europe,Southern Europe,San Marino
+SOM,Primary,ISCED11_1,2023,56.532939999999996,Africa,Eastern Africa,"Somalia, Federal Republic of"
+SRB,Lower secondary,ISCED11_2,2025,0.25029,Europe,Southern Europe,Serbia
+SRB,Pre-primary,ISCED11_02,2025,11.59746,Europe,Southern Europe,Serbia
+SRB,Primary,ISCED11_1,2025,0.2853,Europe,Southern Europe,Serbia
+SRB,Tertiary,ISCED11_5T8,2025,17.14732,Europe,Southern Europe,Serbia
+SRB,Upper secondary,ISCED11_3,2025,2.0089,Europe,Southern Europe,Serbia
+SSD,Lower secondary,ISCED11_2,2024,51.97298,Africa,Eastern Africa,South Sudan
+SSD,Pre-primary,ISCED11_02,2024,51.235580000000006,Africa,Eastern Africa,South Sudan
+SSD,Primary,ISCED11_1,2024,46.87383,Africa,Eastern Africa,South Sudan
+SSD,Upper secondary,ISCED11_3,2024,44.57123,Africa,Eastern Africa,South Sudan
+STP,Lower secondary,ISCED11_2,2025,1.41524,Africa,Middle Africa,São Tomé and Príncipe
+STP,Pre-primary,ISCED11_02,2025,6.569169999999999,Africa,Middle Africa,São Tomé and Príncipe
+STP,Primary,ISCED11_1,2025,1.68856,Africa,Middle Africa,São Tomé and Príncipe
+STP,Tertiary,ISCED11_5T8,2025,20.73997,Africa,Middle Africa,São Tomé and Príncipe
+STP,Upper secondary,ISCED11_3,2025,7.39175,Africa,Middle Africa,São Tomé and Príncipe
+SUR,Lower secondary,ISCED11_2,2023,21.21182,Americas,South America,Suriname
+SUR,Pre-primary,ISCED11_02,2023,32.44321,Americas,South America,Suriname
+SUR,Primary,ISCED11_1,2023,33.75035,Americas,South America,Suriname
+SUR,Tertiary,ISCED11_5T8,2022,12.73011,Americas,South America,Suriname
+SUR,Upper secondary,ISCED11_3,2023,5.48202,Americas,South America,Suriname
+SVK,Lower secondary,ISCED11_2,2024,9.47761,Europe,Eastern Europe,Slovak Republic
+SVK,Pre-primary,ISCED11_02,2024,9.75685,Europe,Eastern Europe,Slovak Republic
+SVK,Primary,ISCED11_1,2024,9.39601,Europe,Eastern Europe,Slovak Republic
+SVK,Tertiary,ISCED11_5T8,2024,12.38317,Europe,Eastern Europe,Slovak Republic
+SVK,Upper secondary,ISCED11_3,2024,18.59049,Europe,Eastern Europe,Slovak Republic
+SVN,Lower secondary,ISCED11_2,2024,0.9860299999999999,Europe,Southern Europe,Slovenia
+SVN,Pre-primary,ISCED11_02,2024,5.40339,Europe,Southern Europe,Slovenia
+SVN,Primary,ISCED11_1,2024,1.15075,Europe,Southern Europe,Slovenia
+SVN,Tertiary,ISCED11_5T8,2024,19.8765,Europe,Southern Europe,Slovenia
+SVN,Upper secondary,ISCED11_3,2024,6.316970000000001,Europe,Southern Europe,Slovenia
+SWE,Lower secondary,ISCED11_2,2024,19.04894,Europe,Northern Europe,Sweden
+SWE,Pre-primary,ISCED11_02,2024,19.02482,Europe,Northern Europe,Sweden
+SWE,Primary,ISCED11_1,2024,12.30132,Europe,Northern Europe,Sweden
+SWE,Tertiary,ISCED11_5T8,2024,12.47433,Europe,Northern Europe,Sweden
+SWE,Upper secondary,ISCED11_3,2024,22.09124,Europe,Northern Europe,Sweden
+SWZ,Lower secondary,ISCED11_2,2016,1.54757,Africa,Southern Africa,Eswatini
+SWZ,Pre-primary,ISCED11_02,2025,6.77257,Africa,Southern Africa,Eswatini
+SWZ,Primary,ISCED11_1,2025,7.1036,Africa,Southern Africa,Eswatini
+SWZ,Upper secondary,ISCED11_3,2016,2.94799,Africa,Southern Africa,Eswatini
+SXM,Tertiary,ISCED11_5T8,2023,100.0,Americas,Caribbean,Sint Maarten (Dutch part)
+SYC,Lower secondary,ISCED11_2,2025,13.608589999999998,Africa,Eastern Africa,Seychelles
+SYC,Pre-primary,ISCED11_02,2025,17.1875,Africa,Eastern Africa,Seychelles
+SYC,Primary,ISCED11_1,2025,15.382219999999998,Africa,Eastern Africa,Seychelles
+SYC,Tertiary,ISCED11_5T8,2025,0.0,Africa,Eastern Africa,Seychelles
+SYC,Upper secondary,ISCED11_3,2025,15.772210000000001,Africa,Eastern Africa,Seychelles
+SYR,Lower secondary,ISCED11_2,2024,7.532849999999999,Asia,Western Asia,Syrian Arab Republic
+SYR,Pre-primary,ISCED11_02,2024,57.53759000000001,Asia,Western Asia,Syrian Arab Republic
+SYR,Primary,ISCED11_1,2024,6.66729,Asia,Western Asia,Syrian Arab Republic
+SYR,Tertiary,ISCED11_5T8,2016,3.32213,Asia,Western Asia,Syrian Arab Republic
+SYR,Upper secondary,ISCED11_3,2024,8.28167,Asia,Western Asia,Syrian Arab Republic
+TCA,Lower secondary,ISCED11_2,2022,40.77834,Americas,Caribbean,Turks and Caicos Islands
+TCA,Pre-primary,ISCED11_02,2022,42.12329,Americas,Caribbean,Turks and Caicos Islands
+TCA,Primary,ISCED11_1,2022,43.22258,Americas,Caribbean,Turks and Caicos Islands
+TCA,Tertiary,ISCED11_5T8,2022,41.53499,Americas,Caribbean,Turks and Caicos Islands
+TCA,Upper secondary,ISCED11_3,2022,37.87234,Americas,Caribbean,Turks and Caicos Islands
+TCD,Lower secondary,ISCED11_2,2025,37.44795,Africa,Middle Africa,Chad
+TCD,Pre-primary,ISCED11_02,2025,74.78931,Africa,Middle Africa,Chad
+TCD,Primary,ISCED11_1,2025,25.53674,Africa,Middle Africa,Chad
+TCD,Tertiary,ISCED11_5T8,2020,19.84107,Africa,Middle Africa,Chad
+TCD,Upper secondary,ISCED11_3,2025,42.4797,Africa,Middle Africa,Chad
+TGO,Lower secondary,ISCED11_2,2023,29.47459,Africa,Western Africa,Togo
+TGO,Pre-primary,ISCED11_02,2025,23.39191,Africa,Western Africa,Togo
+TGO,Primary,ISCED11_1,2024,32.49857,Africa,Western Africa,Togo
+TGO,Tertiary,ISCED11_5T8,2020,19.41091,Africa,Western Africa,Togo
+TGO,Upper secondary,ISCED11_3,2023,34.2453,Africa,Western Africa,Togo
+THA,Lower secondary,ISCED11_2,2026,15.378459999999999,Asia,South-eastern Asia,Thailand
+THA,Pre-primary,ISCED11_02,2026,26.381920000000004,Asia,South-eastern Asia,Thailand
+THA,Primary,ISCED11_1,2026,23.20286,Asia,South-eastern Asia,Thailand
+THA,Tertiary,ISCED11_5T8,2026,7.42679,Asia,South-eastern Asia,Thailand
+THA,Upper secondary,ISCED11_3,2026,20.37734,Asia,South-eastern Asia,Thailand
+TJK,Lower secondary,ISCED11_2,2017,0.9396700000000001,Asia,Central Asia,Tajikistan
+TJK,Pre-primary,ISCED11_02,2017,0.0,Asia,Central Asia,Tajikistan
+TJK,Primary,ISCED11_1,2017,1.1395,Asia,Central Asia,Tajikistan
+TJK,Tertiary,ISCED11_5T8,2017,1.15776,Asia,Central Asia,Tajikistan
+TKL,Lower secondary,ISCED11_2,2023,0.0,Oceania,Polynesia,Tokelau (NZ)
+TKL,Pre-primary,ISCED11_02,2023,0.0,Oceania,Polynesia,Tokelau (NZ)
+TKL,Primary,ISCED11_1,2023,0.0,Oceania,Polynesia,Tokelau (NZ)
+TKL,Upper secondary,ISCED11_3,2023,0.0,Oceania,Polynesia,Tokelau (NZ)
+TKM,Lower secondary,ISCED11_2,2025,0.0,Asia,Central Asia,Turkmenistan
+TKM,Pre-primary,ISCED11_02,2025,0.0,Asia,Central Asia,Turkmenistan
+TKM,Primary,ISCED11_1,2025,0.0,Asia,Central Asia,Turkmenistan
+TKM,Tertiary,ISCED11_5T8,2025,0.0,Asia,Central Asia,Turkmenistan
+TKM,Upper secondary,ISCED11_3,2025,0.0,Asia,Central Asia,Turkmenistan
+TLS,Lower secondary,ISCED11_2,2019,17.26851,Asia,South-eastern Asia,Timor-Leste
+TLS,Pre-primary,ISCED11_02,2019,39.56511,Asia,South-eastern Asia,Timor-Leste
+TLS,Primary,ISCED11_1,2019,12.84671,Asia,South-eastern Asia,Timor-Leste
+TLS,Tertiary,ISCED11_5T8,2023,65.28933,Asia,South-eastern Asia,Timor-Leste
+TLS,Upper secondary,ISCED11_3,2019,32.56974,Asia,South-eastern Asia,Timor-Leste
+TON,Lower secondary,ISCED11_2,2020,67.51217,Oceania,Polynesia,Tonga
+TON,Pre-primary,ISCED11_02,2015,100.0,Oceania,Polynesia,Tonga
+TON,Primary,ISCED11_1,2020,17.85295,Oceania,Polynesia,Tonga
+TON,Upper secondary,ISCED11_3,2020,67.04871,Oceania,Polynesia,Tonga
+TTO,Lower secondary,ISCED11_2,2023,12.09235,Americas,Caribbean,Trinidad and Tobago
+TTO,Pre-primary,ISCED11_02,2023,71.09078,Americas,Caribbean,Trinidad and Tobago
+TTO,Primary,ISCED11_1,2023,9.82224,Americas,Caribbean,Trinidad and Tobago
+TTO,Upper secondary,ISCED11_3,2023,12.96167,Americas,Caribbean,Trinidad and Tobago
+TUN,Lower secondary,ISCED11_2,2026,8.90539,Africa,Northern Africa,Tunisia
+TUN,Pre-primary,ISCED11_02,2016,79.22715,Africa,Northern Africa,Tunisia
+TUN,Primary,ISCED11_1,2026,10.17655,Africa,Northern Africa,Tunisia
+TUN,Tertiary,ISCED11_5T8,2025,15.9229,Africa,Northern Africa,Tunisia
+TUN,Upper secondary,ISCED11_3,2016,9.77982,Africa,Northern Africa,Tunisia
+TUR,Lower secondary,ISCED11_2,2024,6.8874,Asia,Western Asia,Türkiye
+TUR,Pre-primary,ISCED11_02,2024,17.13615,Asia,Western Asia,Türkiye
+TUR,Primary,ISCED11_1,2024,6.19935,Asia,Western Asia,Türkiye
+TUR,Tertiary,ISCED11_5T8,2024,11.38999,Asia,Western Asia,Türkiye
+TUR,Upper secondary,ISCED11_3,2024,9.69487,Asia,Western Asia,Türkiye
+TUV,Lower secondary,ISCED11_2,2023,30.39443,Oceania,Polynesia,Tuvalu
+TUV,Pre-primary,ISCED11_02,2021,0.0,Oceania,Polynesia,Tuvalu
+TUV,Primary,ISCED11_1,2023,15.782119999999999,Oceania,Polynesia,Tuvalu
+TUV,Upper secondary,ISCED11_3,2023,34.10256,Oceania,Polynesia,Tuvalu
+TZA,Lower secondary,ISCED11_2,2021,12.37059,Africa,Eastern Africa,Tanzania
+TZA,Pre-primary,ISCED11_02,2021,7.114990000000001,Africa,Eastern Africa,Tanzania
+TZA,Primary,ISCED11_1,2021,4.54769,Africa,Eastern Africa,Tanzania
+TZA,Tertiary,ISCED11_5T8,2024,36.18513,Africa,Eastern Africa,Tanzania
+TZA,Upper secondary,ISCED11_3,2021,29.298660000000005,Africa,Eastern Africa,Tanzania
+UGA,Pre-primary,ISCED11_02,2025,91.35296,Africa,Eastern Africa,Uganda
+UGA,Primary,ISCED11_1,2025,42.84325,Africa,Eastern Africa,Uganda
+UKR,Lower secondary,ISCED11_2,2025,2.18159,Europe,Eastern Europe,Ukraine
+UKR,Pre-primary,ISCED11_02,2025,2.61233,Europe,Eastern Europe,Ukraine
+UKR,Primary,ISCED11_1,2025,3.04661,Europe,Eastern Europe,Ukraine
+UKR,Tertiary,ISCED11_5T8,2025,11.42769,Europe,Eastern Europe,Ukraine
+UKR,Upper secondary,ISCED11_3,2025,2.55357,Europe,Eastern Europe,Ukraine
+URY,Lower secondary,ISCED11_2,2024,15.466860000000002,Americas,South America,Uruguay
+URY,Pre-primary,ISCED11_02,2024,33.94829,Americas,South America,Uruguay
+URY,Primary,ISCED11_1,2024,16.99599,Americas,South America,Uruguay
+URY,Tertiary,ISCED11_5T8,2024,14.79375,Americas,South America,Uruguay
+URY,Upper secondary,ISCED11_3,2024,10.30836,Americas,South America,Uruguay
+USA,Lower secondary,ISCED11_2,2024,9.21666,Americas,Northern America,United States
+USA,Pre-primary,ISCED11_02,2024,38.05075,Americas,Northern America,United States
+USA,Primary,ISCED11_1,2024,9.56119,Americas,Northern America,United States
+USA,Tertiary,ISCED11_5T8,2024,27.562140000000003,Americas,Northern America,United States
+USA,Upper secondary,ISCED11_3,2024,8.74261,Americas,Northern America,United States
+UZB,Lower secondary,ISCED11_2,2025,0.32977,Asia,Central Asia,Uzbekistan
+UZB,Pre-primary,ISCED11_02,2025,40.63734,Asia,Central Asia,Uzbekistan
+UZB,Primary,ISCED11_1,2024,1.33083,Asia,Central Asia,Uzbekistan
+UZB,Tertiary,ISCED11_5T8,2025,29.62373,Asia,Central Asia,Uzbekistan
+UZB,Upper secondary,ISCED11_3,2025,0.6973,Asia,Central Asia,Uzbekistan
+VCT,Lower secondary,ISCED11_2,2018,27.71429,Americas,Caribbean,St. Vincent and the Grenadines
+VCT,Pre-primary,ISCED11_02,2018,89.08345,Americas,Caribbean,St. Vincent and the Grenadines
+VCT,Primary,ISCED11_1,2018,11.20624,Americas,Caribbean,St. Vincent and the Grenadines
+VCT,Tertiary,ISCED11_5T8,2015,0.0,Americas,Caribbean,St. Vincent and the Grenadines
+VCT,Upper secondary,ISCED11_3,2018,29.27594,Americas,Caribbean,St. Vincent and the Grenadines
+VEN,Lower secondary,ISCED11_2,2024,25.77638,Americas,South America,"Venezuela, RB"
+VEN,Pre-primary,ISCED11_02,2024,13.265889999999999,Americas,South America,"Venezuela, RB"
+VEN,Primary,ISCED11_1,2024,15.56577,Americas,South America,"Venezuela, RB"
+VEN,Upper secondary,ISCED11_3,2024,25.77644,Americas,South America,"Venezuela, RB"
+VGB,Lower secondary,ISCED11_2,2026,22.16495,Americas,Caribbean,British Virgin Islands
+VGB,Pre-primary,ISCED11_02,2021,98.06034,Americas,Caribbean,British Virgin Islands
+VGB,Primary,ISCED11_1,2026,30.38229,Americas,Caribbean,British Virgin Islands
+VGB,Tertiary,ISCED11_5T8,2026,0.0,Americas,Caribbean,British Virgin Islands
+VGB,Upper secondary,ISCED11_3,2026,18.85714,Americas,Caribbean,British Virgin Islands
+VNM,Lower secondary,ISCED11_2,2021,1.48027,Asia,South-eastern Asia,Vietnam
+VNM,Pre-primary,ISCED11_02,2021,18.04826,Asia,South-eastern Asia,Vietnam
+VNM,Primary,ISCED11_1,2021,1.54196,Asia,South-eastern Asia,Vietnam
+VNM,Tertiary,ISCED11_5T8,2022,23.83562,Asia,South-eastern Asia,Vietnam
+VUT,Lower secondary,ISCED11_2,2021,5.48444,Oceania,Melanesia,Vanuatu
+VUT,Pre-primary,ISCED11_02,2021,82.31247,Oceania,Melanesia,Vanuatu
+VUT,Primary,ISCED11_1,2020,5.00798,Oceania,Melanesia,Vanuatu
+VUT,Upper secondary,ISCED11_3,2021,9.96501,Oceania,Melanesia,Vanuatu
+WSM,Lower secondary,ISCED11_2,2021,19.53613,Oceania,Polynesia,Samoa
+WSM,Pre-primary,ISCED11_02,2021,100.0,Oceania,Polynesia,Samoa
+WSM,Primary,ISCED11_1,2021,20.26836,Oceania,Polynesia,Samoa
+WSM,Tertiary,ISCED11_5T8,2024,23.90176,Oceania,Polynesia,Samoa
+WSM,Upper secondary,ISCED11_3,2016,38.41452,Oceania,Polynesia,Samoa
+YEM,Lower secondary,ISCED11_2,2016,4.34511,Asia,Western Asia,"Yemen, Rep."
+YEM,Pre-primary,ISCED11_02,2016,40.49009,Asia,Western Asia,"Yemen, Rep."
+YEM,Primary,ISCED11_1,2016,5.03547,Asia,Western Asia,"Yemen, Rep."
+YEM,Upper secondary,ISCED11_3,2016,3.1034,Asia,Western Asia,"Yemen, Rep."
+ZAF,Lower secondary,ISCED11_2,2024,4.90799,Africa,Southern Africa,South Africa
+ZAF,Pre-primary,ISCED11_02,2024,6.58297,Africa,Southern Africa,South Africa
+ZAF,Primary,ISCED11_1,2024,5.80969,Africa,Southern Africa,South Africa
+ZAF,Tertiary,ISCED11_5T8,2024,8.49532,Africa,Southern Africa,South Africa
+ZAF,Upper secondary,ISCED11_3,2024,5.04654,Africa,Southern Africa,South Africa
+ZMB,Lower secondary,ISCED11_2,2017,11.51309,Africa,Eastern Africa,Zambia
+ZMB,Tertiary,ISCED11_5T8,2024,49.23944,Africa,Eastern Africa,Zambia
+ZWE,Pre-primary,ISCED11_02,2025,12.713959999999998,Africa,Eastern Africa,Zimbabwe
+ZWE,Primary,ISCED11_1,2025,6.57056,Africa,Eastern Africa,Zimbabwe
+ZWE,Tertiary,ISCED11_5T8,2015,6.92237,Africa,Eastern Africa,Zimbabwe

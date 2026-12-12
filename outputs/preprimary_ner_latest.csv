@@ -1,0 +1,192 @@
+iso3,country,continent,subregion,sex,year,value
+AGO,Angola,Africa,Middle Africa,Total,2023,16.74164962768555
+AIA,Anguilla,Americas,Caribbean,Total,2023,88.18835192
+ALB,Albania,Europe,Southern Europe,Total,2024,92.5615463256836
+AND,Andorra,Europe,Southern Europe,Total,2024,98.4941635131836
+ARE,United Arab Emirates,Asia,Western Asia,Total,2025,84.84477996826172
+ARG,Argentina,Americas,South America,Total,2024,80.70207214355469
+ARM,Armenia,Asia,Western Asia,Total,2025,63.32006072998047
+AUS,Australia,Oceania,Australia and New Zealand,Total,2024,85.7995376586914
+AUT,Austria,Europe,Western Europe,Total,2024,86.02503967285156
+AZE,Azerbaijan,Asia,Western Asia,Total,2025,53.95307922363281
+BDI,Burundi,Africa,Eastern Africa,Total,2025,14.59261989593506
+BEL,Belgium,Europe,Western Europe,Total,2024,97.75041198730467
+BEN,Benin,Africa,Western Africa,Total,2018,12.93575000762939
+BFA,Burkina Faso,Africa,Western Africa,Total,2025,9.444890022277832
+BGD,Bangladesh,Asia,Southern Asia,Total,2025,26.88972125
+BGR,Bulgaria,Europe,Eastern Europe,Total,2024,87.92156219482422
+BHR,Bahrain,Asia,Western Asia,Total,2025,50.42107009887695
+BHS,"Bahamas, The",Americas,Caribbean,Total,2025,24.00274085998535
+BIH,Bosnia and Herzegovina,Europe,Southern Europe,Total,2025,42.59907150268555
+BLR,Belarus,Europe,Eastern Europe,Total,2019,94.4449691772461
+BLZ,Belize,Americas,Central America,Total,2025,41.43880844116211
+BOL,Bolivia,Americas,South America,Total,2025,78.91143035888672
+BRA,Brazil,Americas,South America,Total,2024,82.41129302978516
+BRB,Barbados,Americas,Caribbean,Total,2025,59.9682502746582
+BRN,Brunei Darussalam,Asia,South-eastern Asia,Total,2025,66.91912505
+BTN,Bhutan,Asia,Southern Asia,Total,2025,60.14143692
+BWA,Botswana,Africa,Southern Africa,Total,2022,19.6596781
+CAF,Central African Republic,Africa,Middle Africa,Total,2017,4.87997966
+CHE,Switzerland,Europe,Western Europe,Total,2024,73.59162139892578
+CHL,Chile,Americas,South America,Total,2024,77.22270965576172
+CIV,Côte d’Ivoire,Africa,Western Africa,Total,2025,11.66257953643799
+CMR,Cameroon,Africa,Middle Africa,Total,2025,32.57284927368164
+COD,"Congo, Dem. Rep.",Africa,Middle Africa,Total,2024,6.840680122375488
+COG,"Congo, Rep.",Africa,Middle Africa,Total,2018,9.033340454101562
+COK,Cook Islands,Oceania,Polynesia,Total,2025,93.8172043
+COL,Colombia,Americas,South America,Total,2024,73.72209167480469
+COM,Comoros,Africa,Eastern Africa,Total,2025,35.36399544
+CPV,Cabo Verde,Africa,Western Africa,Total,2022,67.7523422241211
+CRI,Costa Rica,Americas,Central America,Total,2024,99.16796875
+CUB,Cuba,Americas,Caribbean,Total,2025,99.0525894165039
+CUW,Curaçao,Americas,Caribbean,Total,2023,70.58439636230469
+CYM,Cayman Islands,Americas,Caribbean,Total,2025,81.01851654052734
+CYP,Cyprus,Asia,Western Asia,Total,2024,67.95011901855469
+CZE,Czechia,Europe,Eastern Europe,Total,2024,85.20989990234375
+DEU,Germany,Europe,Western Europe,Total,2024,95.55420684814452
+DMA,Dominica,Americas,Caribbean,Total,2023,83.94158172607422
+DNK,Denmark,Europe,Northern Europe,Total,2024,95.07289123535156
+DOM,Dominican Republic,Americas,Caribbean,Total,2025,62.31111907958984
+DZA,Algeria,Africa,Northern Africa,Total,2025,63.14113998413086
+ECU,Ecuador,Americas,South America,Total,2025,63.92803955078125
+EGY,"Egypt, Arab Rep.",Africa,Northern Africa,Total,2024,26.83456039428711
+ERI,Eritrea,Africa,Eastern Africa,Total,2024,32.21454981
+ESP,Spain,Europe,Southern Europe,Total,2024,97.7070083618164
+ETH,Ethiopia,Africa,Eastern Africa,Total,2025,11.95527035
+FIN,Finland,Europe,Northern Europe,Total,2024,91.8257293701172
+FJI,Fiji,Oceania,Melanesia,Total,2025,24.73644807
+FRA,France,Europe,Western Europe,Total,2024,99.48499298095705
+FSM,"Micronesia, Fed. Sts.",Oceania,Micronesia,Total,2025,20.10323661
+GAB,Gabon,Africa,Middle Africa,Total,2019,42.18383026123047
+GBR,United Kingdom,Europe,Northern Europe,Total,2015,96.7912826538086
+GHA,Ghana,Africa,Western Africa,Total,2021,75.02353316
+GIB,Gibraltar,Europe,Southern Europe,Total,2023,99.7260284423828
+GIN,Guinea,Africa,Western Africa,Total,2021,13.24792172
+GMB,"Gambia, The",Africa,Western Africa,Total,2025,43.57761439
+GNQ,Equatorial Guinea,Africa,Middle Africa,Total,2021,15.11488957
+GRC,Greece,Europe,Southern Europe,Total,2024,98.64634704589844
+GRD,Grenada,Americas,Caribbean,Total,2024,99.72036606
+GTM,Guatemala,Americas,Central America,Total,2025,52.47151947021484
+GUY,Guyana,Americas,South America,Total,2023,64.64902116
+HKG,"Hong Kong SAR, China",Asia,Eastern Asia,Total,2025,95.56197357177734
+HND,Honduras,Americas,Central America,Total,2025,27.8859691619873
+HRV,Croatia,Europe,Southern Europe,Total,2024,80.04550170898438
+HTI,Haiti,Americas,Caribbean,Total,2025,90.85946635
+HUN,Hungary,Europe,Eastern Europe,Total,2024,93.21349334716795
+IDN,Indonesia,Asia,South-eastern Asia,Total,2026,51.49994075
+IND,India,Asia,Southern Asia,Total,2026,43.65808294
+IRL,Ireland,Europe,Northern Europe,Total,2022,83.11470031738281
+IRN,"Iran, Islamic Rep.",Asia,Southern Asia,Total,2020,59.81148910522461
+IRQ,Iraq,Asia,Western Asia,Total,2025,11.04701042175293
+ISL,Iceland,Europe,Northern Europe,Total,2024,96.22821044921876
+ISR,Israel,Asia,Western Asia,Total,2024,99.37287139892578
+ITA,Italy,Europe,Southern Europe,Total,2024,91.71582794189452
+JAM,Jamaica,Americas,Caribbean,Total,2024,98.70008087158205
+JOR,Jordan,Asia,Western Asia,Total,2024,39.50849914550781
+JPN,Japan,Asia,Eastern Asia,Total,2024,94.93437957763672
+KAZ,Kazakhstan,Asia,Central Asia,Total,2026,70.74005786
+KEN,Kenya,Africa,Eastern Africa,Total,2023,57.70171274
+KGZ,Kyrgyz Republic,Asia,Central Asia,Total,2026,38.35430174
+KHM,Cambodia,Asia,South-eastern Asia,Total,2025,38.86669443
+KIR,Kiribati,Oceania,Micronesia,Total,2024,91.94435794
+KNA,St. Kitts and Nevis,Americas,Caribbean,Total,2026,93.27956989
+KOR,"Korea, Rep.",Asia,Eastern Asia,Total,2024,95.59850311279295
+KWT,Kuwait,Asia,Western Asia,Total,2024,33.29516983032227
+LAO,Lao PDR,Asia,South-eastern Asia,Total,2026,49.66913599
+LBN,Lebanon,Asia,Western Asia,Total,2025,61.85652923583984
+LBR,Liberia,Africa,Western Africa,Total,2022,25.29027928
+LCA,St. Lucia,Americas,Caribbean,Total,2023,67.3086166381836
+LIE,Liechtenstein,Europe,Western Europe,Total,2021,76.32305145263672
+LKA,Sri Lanka,Asia,Southern Asia,Total,2025,32.04426078
+LSO,Lesotho,Africa,Southern Africa,Total,2020,20.58247123
+LTU,Lithuania,Europe,Northern Europe,Total,2024,51.61558151245117
+LUX,Luxembourg,Europe,Western Europe,Total,2024,95.82398986816406
+LVA,Latvia,Europe,Northern Europe,Total,2024,96.29073333740234
+MAC,"Macao SAR, China",Asia,Eastern Asia,Total,2025,92.77986907958984
+MAR,Morocco,Africa,Northern Africa,Total,2024,70.45636749267578
+MCO,Monaco,Europe,Western Europe,Total,2025,95.08840942382812
+MDA,Moldova,Europe,Eastern Europe,Total,2020,92.76554107666016
+MDG,Madagascar,Africa,Eastern Africa,Total,2024,37.41348558
+MDV,Maldives,Asia,Southern Asia,Total,2025,81.24102728
+MEX,Mexico,Americas,Central America,Total,2024,66.06298065185547
+MHL,Marshall Islands,Oceania,Micronesia,Total,2026,89.04282116
+MKD,North Macedonia,Europe,Southern Europe,Total,2023,45.17927169799805
+MLI,Mali,Africa,Western Africa,Total,2023,5.163549900054932
+MLT,Malta,Europe,Southern Europe,Total,2023,93.18901824951172
+MMR,Myanmar,Asia,South-eastern Asia,Total,2018,8.351590156555176
+MNE,Montenegro,Europe,Southern Europe,Total,2023,78.0637435913086
+MNG,Mongolia,Asia,Eastern Asia,Total,2025,91.23500907
+MSR,Montserrat,Americas,Caribbean,Total,2025,50.94339623
+MUS,Mauritius,Africa,Eastern Africa,Total,2025,74.32250213623047
+MYS,Malaysia,Asia,South-eastern Asia,Total,2025,83.92107785
+NAM,Namibia,Africa,Southern Africa,Total,2025,33.90267544
+NER,Niger,Africa,Western Africa,Total,2025,6.717850208282471
+NGA,Nigeria,Africa,Western Africa,Total,2023,29.6660099029541
+NIC,Nicaragua,Americas,Central America,Total,2023,66.2467269897461
+NIU,Niue,Oceania,Polynesia,Total,2026,62.5
+NLD,Netherlands,Europe,Western Europe,Total,2024,93.64115142822266
+NOR,Norway,Europe,Northern Europe,Total,2024,97.20494842529295
+NPL,Nepal,Asia,Southern Asia,Total,2026,51.23408177
+NRU,Naoero,Oceania,Polynesia,Total,2025,87.13043478
+NZL,New Zealand,Oceania,Australia and New Zealand,Total,2024,83.83631896972656
+OMN,Oman,Asia,Western Asia,Total,2025,48.33198928833008
+PAK,Pakistan,Asia,Southern Asia,Total,2025,35.0833123
+PAN,Panama,Americas,Central America,Total,2025,65.5451431274414
+PER,Peru,Americas,South America,Total,2024,89.9953384399414
+PHL,Philippines,Asia,South-eastern Asia,Total,2025,75.0960141
+PLW,Palau,Oceania,Micronesia,Total,2023,82.75290216
+PNG,Papua New Guinea,Oceania,Melanesia,Total,2023,15.96862595
+POL,Poland,Europe,Eastern Europe,Total,2024,96.856201171875
+PRI,Puerto Rico,Americas,Caribbean,Total,2024,42.72608759
+PRT,Portugal,Europe,Southern Europe,Total,2024,94.48087310791016
+PRY,Paraguay,Americas,South America,Total,2025,46.02935028076172
+PSE,West Bank and Gaza,Asia,Western Asia,Total,2025,30.99090003967285
+QAT,Qatar,Asia,Western Asia,Total,2025,53.53646087646484
+ROU,Romania,Europe,Eastern Europe,Total,2024,75.90267181396484
+RUS,Russian Federation,Europe,Eastern Europe,Total,2019,82.54058074951172
+RWA,Rwanda,Africa,Eastern Africa,Total,2025,50.32035827636719
+SAU,Saudi Arabia,Asia,Western Asia,Total,2025,26.67831039428711
+SDN,Sudan,Africa,Northern Africa,Total,2019,36.78026962280273
+SEN,Senegal,Africa,Western Africa,Total,2025,22.06768989562988
+SGP,Singapore,Asia,South-eastern Asia,Total,2024,95.90879821777344
+SLB,Solomon Islands,Oceania,Melanesia,Total,2024,33.54370669
+SLE,Sierra Leone,Africa,Western Africa,Total,2025,26.12451611
+SLV,El Salvador,Americas,Central America,Total,2024,64.7408218383789
+SMR,San Marino,Europe,Southern Europe,Total,2025,96.9697036743164
+SRB,Serbia,Europe,Southern Europe,Total,2025,67.36934661865234
+SSD,South Sudan,Africa,Eastern Africa,Total,2024,8.76587963104248
+STP,São Tomé and Príncipe,Africa,Middle Africa,Total,2025,45.78791046142578
+SUR,Suriname,Americas,South America,Total,2024,81.00485003
+SVK,Slovak Republic,Europe,Eastern Europe,Total,2024,81.79273223876953
+SVN,Slovenia,Europe,Southern Europe,Total,2024,93.56324768066406
+SWE,Sweden,Europe,Northern Europe,Total,2024,96.21736907958984
+SXM,Sint Maarten (Dutch part),Americas,Caribbean,Total,2023,15.97846031188965
+SYC,Seychelles,Africa,Eastern Africa,Total,2025,84.48979949951172
+SYR,Syrian Arab Republic,Asia,Western Asia,Total,2024,10.9240198135376
+TCA,Turks and Caicos Islands,Americas,Caribbean,Total,2025,91.78470255
+TCD,Chad,Africa,Middle Africa,Total,2025,1.903540015220642
+TGO,Togo,Africa,Western Africa,Total,2025,28.20272064208984
+THA,Thailand,Asia,South-eastern Asia,Total,2026,65.77596716
+TJK,Tajikistan,Asia,Central Asia,Total,2017,8.115630149841309
+TKL,Tokelau (NZ),Oceania,Polynesia,Total,2026,47.36842105
+TKM,Turkmenistan,Asia,Central Asia,Total,2024,31.97871017456055
+TLS,Timor-Leste,Asia,South-eastern Asia,Total,2020,25.18858203
+TON,Tonga,Oceania,Polynesia,Total,2025,41.43267743
+TTO,Trinidad and Tobago,Americas,Caribbean,Total,2025,67.92788436
+TUR,Türkiye,Asia,Western Asia,Total,2024,50.1709098815918
+TUV,Tuvalu,Oceania,Polynesia,Total,2025,95.3068868
+TZA,Tanzania,Africa,Eastern Africa,Total,2024,25.52075351
+UKR,Ukraine,Europe,Eastern Europe,Total,2025,71.21370697021484
+URY,Uruguay,Americas,South America,Total,2024,80.93914031982422
+USA,United States,Americas,Northern America,Total,2024,64.71713256835938
+UZB,Uzbekistan,Asia,Central Asia,Total,2026,69.78473426
+VCT,St. Vincent and the Grenadines,Americas,Caribbean,Total,2025,75.14078842
+VEN,"Venezuela, RB",Americas,South America,Total,2017,68.05220794677734
+VGB,British Virgin Islands,Americas,Caribbean,Total,2024,55.82450866699219
+VNM,Vietnam,Asia,South-eastern Asia,Total,2025,93.08028768
+VUT,Vanuatu,Oceania,Melanesia,Total,2024,60.52993018
+WSM,Samoa,Oceania,Polynesia,Total,2025,29.07623318
+YEM,"Yemen, Rep.",Asia,Western Asia,Total,2016,1.315979957580566
+ZAF,South Africa,Africa,Southern Africa,Total,2024,18.61346054077148
+ZMB,Zambia,Africa,Eastern Africa,Total,2024,22.92206954956055
+ZWE,Zimbabwe,Africa,Eastern Africa,Total,2025,39.28060041

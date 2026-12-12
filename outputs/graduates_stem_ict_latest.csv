@@ -1,0 +1,883 @@
+iso3,indicator,sex,country,continent,subregion,year,value
+ABW,grad_stem,Female,Aruba,Americas,Caribbean,2016,1.28205
+ABW,grad_stem,Male,Aruba,Americas,Caribbean,2016,4.34783
+ABW,grad_stem,Total,Aruba,Americas,Caribbean,2016,2.22222
+AFG,grad_ict,Female,Afghanistan,Asia,Southern Asia,2020,2.53087
+AFG,grad_ict,Male,Afghanistan,Asia,Southern Asia,2020,5.35667
+AFG,grad_ict,Total,Afghanistan,Asia,Southern Asia,2020,4.58943
+AFG,grad_stem,Female,Afghanistan,Asia,Southern Asia,2020,5.23309
+AFG,grad_stem,Male,Afghanistan,Asia,Southern Asia,2020,13.48585
+AFG,grad_stem,Total,Afghanistan,Asia,Southern Asia,2020,11.24512
+AGO,grad_ict,Female,Angola,Africa,Middle Africa,2022,0.163265306
+AGO,grad_ict,Male,Angola,Africa,Middle Africa,2022,1.001251564
+AGO,grad_ict,Total,Angola,Africa,Middle Africa,2022,0.583930815
+AGO,grad_stem,Female,Angola,Africa,Middle Africa,2022,6.285714286
+AGO,grad_stem,Male,Angola,Africa,Middle Africa,2022,14.76109843
+AGO,grad_stem,Total,Angola,Africa,Middle Africa,2022,10.54032079
+ALB,grad_ict,Female,Albania,Europe,Southern Europe,2024,5.34088
+ALB,grad_ict,Male,Albania,Europe,Southern Europe,2024,13.18738
+ALB,grad_ict,Total,Albania,Europe,Southern Europe,2024,8.02327
+ALB,grad_stem,Female,Albania,Europe,Southern Europe,2024,15.79089
+ALB,grad_stem,Male,Albania,Europe,Southern Europe,2024,39.98755
+ALB,grad_stem,Total,Albania,Europe,Southern Europe,2024,24.06271
+AND,grad_ict,Female,Andorra,Europe,Southern Europe,2025,3.50109
+AND,grad_ict,Male,Andorra,Europe,Southern Europe,2025,12.41535
+AND,grad_ict,Total,Andorra,Europe,Southern Europe,2025,7.88889
+AND,grad_stem,Female,Andorra,Europe,Southern Europe,2025,12.25383
+AND,grad_stem,Male,Andorra,Europe,Southern Europe,2025,55.98194
+AND,grad_stem,Total,Andorra,Europe,Southern Europe,2025,33.77778
+ARE,grad_ict,Female,United Arab Emirates,Asia,Western Asia,2025,8.699
+ARE,grad_ict,Male,United Arab Emirates,Asia,Western Asia,2025,9.90027
+ARE,grad_ict,Total,United Arab Emirates,Asia,Western Asia,2025,9.26392
+ARE,grad_stem,Female,United Arab Emirates,Asia,Western Asia,2025,32.39928
+ARE,grad_stem,Male,United Arab Emirates,Asia,Western Asia,2025,41.80084
+ARE,grad_stem,Total,United Arab Emirates,Asia,Western Asia,2025,36.8205
+ARG,grad_ict,Female,Argentina,Americas,South America,2024,1.13662
+ARG,grad_ict,Male,Argentina,Americas,South America,2024,5.35312
+ARG,grad_ict,Total,Argentina,Americas,South America,2024,2.49802
+ARG,grad_stem,Female,Argentina,Americas,South America,2024,10.07558
+ARG,grad_stem,Male,Argentina,Americas,South America,2024,24.95441
+ARG,grad_stem,Total,Argentina,Americas,South America,2024,14.87957
+ARM,grad_ict,Female,Armenia,Asia,Western Asia,2025,5.46672
+ARM,grad_ict,Male,Armenia,Asia,Western Asia,2025,16.39161
+ARM,grad_ict,Total,Armenia,Asia,Western Asia,2025,9.9727
+ARM,grad_stem,Female,Armenia,Asia,Western Asia,2025,11.39806
+ARM,grad_stem,Male,Armenia,Asia,Western Asia,2025,34.12412
+ARM,grad_stem,Total,Armenia,Asia,Western Asia,2025,20.77144
+AUS,grad_ict,Female,Australia,Oceania,Australia and New Zealand,2024,3.52798
+AUS,grad_ict,Male,Australia,Oceania,Australia and New Zealand,2024,12.25253
+AUS,grad_ict,Total,Australia,Oceania,Australia and New Zealand,2024,7.24128
+AUS,grad_stem,Female,Australia,Oceania,Australia and New Zealand,2024,11.84606
+AUS,grad_stem,Male,Australia,Oceania,Australia and New Zealand,2024,31.94604
+AUS,grad_stem,Total,Australia,Oceania,Australia and New Zealand,2024,20.4009
+AUT,grad_ict,Female,Austria,Europe,Western Europe,2024,2.00092
+AUT,grad_ict,Male,Austria,Europe,Western Europe,2024,10.6036
+AUT,grad_ict,Total,Austria,Europe,Western Europe,2024,5.7934
+AUT,grad_stem,Female,Austria,Europe,Western Europe,2024,15.9568
+AUT,grad_stem,Male,Austria,Europe,Western Europe,2024,49.09553
+AUT,grad_stem,Total,Austria,Europe,Western Europe,2024,30.56595
+AZE,grad_ict,Female,Azerbaijan,Asia,Western Asia,2025,4.01629
+AZE,grad_ict,Male,Azerbaijan,Asia,Western Asia,2025,6.5016
+AZE,grad_ict,Total,Azerbaijan,Asia,Western Asia,2025,5.11778
+AZE,grad_stem,Female,Azerbaijan,Asia,Western Asia,2025,17.99981
+AZE,grad_stem,Male,Azerbaijan,Asia,Western Asia,2025,37.86246
+AZE,grad_stem,Total,Azerbaijan,Asia,Western Asia,2025,26.80296
+BDI,grad_ict,Female,Burundi,Africa,Eastern Africa,2024,4.10068
+BDI,grad_ict,Male,Burundi,Africa,Eastern Africa,2024,8.05634
+BDI,grad_ict,Total,Burundi,Africa,Eastern Africa,2024,6.34211
+BDI,grad_stem,Female,Burundi,Africa,Eastern Africa,2024,5.89319
+BDI,grad_stem,Male,Burundi,Africa,Eastern Africa,2024,12.70423
+BDI,grad_stem,Total,Burundi,Africa,Eastern Africa,2024,9.75259
+BEL,grad_ict,Female,Belgium,Europe,Western Europe,2024,0.85986
+BEL,grad_ict,Male,Belgium,Europe,Western Europe,2024,7.04201
+BEL,grad_ict,Total,Belgium,Europe,Western Europe,2024,3.40333
+BEL,grad_stem,Female,Belgium,Europe,Western Europe,2024,9.49585
+BEL,grad_stem,Male,Belgium,Europe,Western Europe,2024,34.30135
+BEL,grad_stem,Total,Belgium,Europe,Western Europe,2024,19.70138
+BEN,grad_ict,Female,Benin,Africa,Western Africa,2022,2.06904
+BEN,grad_ict,Male,Benin,Africa,Western Africa,2022,4.57903
+BEN,grad_ict,Total,Benin,Africa,Western Africa,2022,3.60323
+BEN,grad_stem,Female,Benin,Africa,Western Africa,2022,16.72121
+BEN,grad_stem,Male,Benin,Africa,Western Africa,2022,24.96979
+BEN,grad_stem,Total,Benin,Africa,Western Africa,2022,21.76304
+BFA,grad_ict,Female,Burkina Faso,Africa,Western Africa,2025,0.49468
+BFA,grad_ict,Male,Burkina Faso,Africa,Western Africa,2025,0.95185
+BFA,grad_ict,Total,Burkina Faso,Africa,Western Africa,2025,0.76812
+BFA,grad_stem,Female,Burkina Faso,Africa,Western Africa,2025,14.55554
+BFA,grad_stem,Male,Burkina Faso,Africa,Western Africa,2025,27.59367
+BFA,grad_stem,Total,Burkina Faso,Africa,Western Africa,2025,22.35376
+BGD,grad_ict,Female,Bangladesh,Asia,Southern Asia,2020,1.78690912
+BGD,grad_ict,Male,Bangladesh,Asia,Southern Asia,2020,1.851664719
+BGD,grad_ict,Total,Bangladesh,Asia,Southern Asia,2020,1.833472604
+BGD,grad_stem,Female,Bangladesh,Asia,Southern Asia,2020,8.081574819
+BGD,grad_stem,Male,Bangladesh,Asia,Southern Asia,2020,12.34304017
+BGD,grad_stem,Total,Bangladesh,Asia,Southern Asia,2020,11.14584535
+BGR,grad_ict,Female,Bulgaria,Europe,Eastern Europe,2024,2.52646
+BGR,grad_ict,Male,Bulgaria,Europe,Eastern Europe,2024,8.20251
+BGR,grad_ict,Total,Bulgaria,Europe,Eastern Europe,2024,4.66214
+BGR,grad_stem,Female,Bulgaria,Europe,Eastern Europe,2024,11.67218
+BGR,grad_stem,Male,Bulgaria,Europe,Eastern Europe,2024,31.56065
+BGR,grad_stem,Total,Bulgaria,Europe,Eastern Europe,2024,19.15546
+BHR,grad_ict,Female,Bahrain,Asia,Western Asia,2025,5.33405
+BHR,grad_ict,Male,Bahrain,Asia,Western Asia,2025,11.42932
+BHR,grad_ict,Total,Bahrain,Asia,Western Asia,2025,7.80883
+BHR,grad_stem,Female,Bahrain,Asia,Western Asia,2025,15.48132
+BHR,grad_stem,Male,Bahrain,Asia,Western Asia,2025,29.92643
+BHR,grad_stem,Total,Bahrain,Asia,Western Asia,2025,21.34628
+BIH,grad_ict,Female,Bosnia and Herzegovina,Europe,Southern Europe,2025,4.2803
+BIH,grad_ict,Male,Bosnia and Herzegovina,Europe,Southern Europe,2025,13.91551
+BIH,grad_ict,Total,Bosnia and Herzegovina,Europe,Southern Europe,2025,7.74532
+BIH,grad_stem,Female,Bosnia and Herzegovina,Europe,Southern Europe,2025,17.23126
+BIH,grad_stem,Male,Bosnia and Herzegovina,Europe,Southern Europe,2025,34.14634
+BIH,grad_stem,Total,Bosnia and Herzegovina,Europe,Southern Europe,2025,23.31428
+BLR,grad_ict,Female,Belarus,Europe,Eastern Europe,2025,3.32756
+BLR,grad_ict,Male,Belarus,Europe,Eastern Europe,2025,11.59228
+BLR,grad_ict,Total,Belarus,Europe,Eastern Europe,2025,7.14395
+BLR,grad_stem,Female,Belarus,Europe,Eastern Europe,2025,16.71669
+BLR,grad_stem,Male,Belarus,Europe,Eastern Europe,2025,58.54867
+BLR,grad_stem,Total,Belarus,Europe,Eastern Europe,2025,36.03339
+BLZ,grad_ict,Female,Belize,Americas,Central America,2025,1.77165
+BLZ,grad_ict,Male,Belize,Americas,Central America,2025,13.62049
+BLZ,grad_ict,Total,Belize,Americas,Central America,2025,6.0428
+BLZ,grad_stem,Female,Belize,Americas,Central America,2025,13.38583
+BLZ,grad_stem,Male,Belize,Americas,Central America,2025,33.17811
+BLZ,grad_stem,Total,Belize,Americas,Central America,2025,20.52035
+BMU,grad_ict,Female,Bermuda,Americas,Northern America,2023,2.38095
+BMU,grad_ict,Male,Bermuda,Americas,Northern America,2023,8.51064
+BMU,grad_ict,Total,Bermuda,Americas,Northern America,2023,5.61798
+BMU,grad_stem,Female,Bermuda,Americas,Northern America,2023,4.7619
+BMU,grad_stem,Male,Bermuda,Americas,Northern America,2023,46.80851
+BMU,grad_stem,Total,Bermuda,Americas,Northern America,2023,26.96629
+BRA,grad_ict,Female,Brazil,Americas,South America,2024,2.31455
+BRA,grad_ict,Male,Brazil,Americas,South America,2024,14.23998
+BRA,grad_ict,Total,Brazil,Americas,South America,2024,7.1685
+BRA,grad_stem,Female,Brazil,Americas,South America,2024,8.71685
+BRA,grad_stem,Male,Brazil,Americas,South America,2024,30.22512
+BRA,grad_stem,Total,Brazil,Americas,South America,2024,17.47126
+BRN,grad_ict,Female,Brunei Darussalam,Asia,South-eastern Asia,2025,13.15675206
+BRN,grad_ict,Male,Brunei Darussalam,Asia,South-eastern Asia,2025,20.07746934
+BRN,grad_ict,Total,Brunei Darussalam,Asia,South-eastern Asia,2025,15.93977155
+BRN,grad_stem,Female,Brunei Darussalam,Asia,South-eastern Asia,2025,26.87798524
+BRN,grad_stem,Male,Brunei Darussalam,Asia,South-eastern Asia,2025,45.12588767
+BRN,grad_stem,Total,Brunei Darussalam,Asia,South-eastern Asia,2025,34.21599169
+BWA,grad_ict,Female,Botswana,Africa,Southern Africa,2024,1.397910195
+BWA,grad_ict,Male,Botswana,Africa,Southern Africa,2024,1.428781853
+BWA,grad_ict,Total,Botswana,Africa,Southern Africa,2024,1.41301997
+BWA,grad_stem,Female,Botswana,Africa,Southern Africa,2024,11.15504095
+BWA,grad_stem,Male,Botswana,Africa,Southern Africa,2024,10.70849904
+BWA,grad_stem,Total,Botswana,Africa,Southern Africa,2024,10.93648619
+CAN,grad_ict,Female,Canada,Americas,Northern America,2024,3.40251
+CAN,grad_ict,Male,Canada,Americas,Northern America,2024,11.49269
+CAN,grad_ict,Total,Canada,Americas,Northern America,2024,6.93629
+CAN,grad_stem,Female,Canada,Americas,Northern America,2024,16.52047
+CAN,grad_stem,Male,Canada,Americas,Northern America,2024,38.48313
+CAN,grad_stem,Total,Canada,Americas,Northern America,2024,26.11372
+CHE,grad_ict,Female,Switzerland,Europe,Western Europe,2023,1.08609
+CHE,grad_ict,Male,Switzerland,Europe,Western Europe,2023,5.9542
+CHE,grad_ict,Total,Switzerland,Europe,Western Europe,2023,3.48403
+CHE,grad_stem,Female,Switzerland,Europe,Western Europe,2023,13.08968
+CHE,grad_stem,Male,Switzerland,Europe,Western Europe,2023,37.84812
+CHE,grad_stem,Total,Switzerland,Europe,Western Europe,2023,25.28521
+CHL,grad_ict,Female,Chile,Americas,South America,2024,0.98648
+CHL,grad_ict,Male,Chile,Americas,South America,2024,7.82154
+CHL,grad_ict,Total,Chile,Americas,South America,2024,3.9612
+CHL,grad_stem,Female,Chile,Americas,South America,2024,8.41097
+CHL,grad_stem,Male,Chile,Americas,South America,2024,41.08235
+CHL,grad_stem,Total,Chile,Americas,South America,2024,22.63003
+CMR,grad_ict,Female,Cameroon,Africa,Middle Africa,2023,3.83061
+CMR,grad_ict,Male,Cameroon,Africa,Middle Africa,2023,8.76011
+CMR,grad_ict,Total,Cameroon,Africa,Middle Africa,2023,6.33893
+CMR,grad_stem,Female,Cameroon,Africa,Middle Africa,2023,15.54017
+CMR,grad_stem,Male,Cameroon,Africa,Middle Africa,2023,45.98724
+CMR,grad_stem,Total,Cameroon,Africa,Middle Africa,2023,31.03282
+COD,grad_ict,Female,"Congo, Dem. Rep.",Africa,Middle Africa,2016,6.66179
+COD,grad_ict,Male,"Congo, Dem. Rep.",Africa,Middle Africa,2016,6.23909
+COD,grad_ict,Total,"Congo, Dem. Rep.",Africa,Middle Africa,2016,6.38761
+COD,grad_stem,Female,"Congo, Dem. Rep.",Africa,Middle Africa,2016,11.04341
+COD,grad_stem,Male,"Congo, Dem. Rep.",Africa,Middle Africa,2016,17.85615
+COD,grad_stem,Total,"Congo, Dem. Rep.",Africa,Middle Africa,2016,15.46235
+COG,grad_ict,Female,"Congo, Rep.",Africa,Middle Africa,2017,1.33578
+COG,grad_ict,Male,"Congo, Rep.",Africa,Middle Africa,2017,2.62713
+COG,grad_ict,Total,"Congo, Rep.",Africa,Middle Africa,2017,2.08812
+COG,grad_stem,Female,"Congo, Rep.",Africa,Middle Africa,2017,7.54322
+COG,grad_stem,Male,"Congo, Rep.",Africa,Middle Africa,2017,20.56671
+COG,grad_stem,Total,"Congo, Rep.",Africa,Middle Africa,2017,15.13064
+COK,grad_stem,Female,Cook Islands,Oceania,Polynesia,2015,2.985074627
+COK,grad_stem,Male,Cook Islands,Oceania,Polynesia,2015,3.092783505
+COK,grad_stem,Total,Cook Islands,Oceania,Polynesia,2015,3.048780488
+COL,grad_ict,Female,Colombia,Americas,South America,2024,1.87623
+COL,grad_ict,Male,Colombia,Americas,South America,2024,7.42314
+COL,grad_ict,Total,Colombia,Americas,South America,2024,4.35051
+COL,grad_stem,Female,Colombia,Americas,South America,2024,14.41157
+COL,grad_stem,Male,Colombia,Americas,South America,2024,33.8071
+COL,grad_stem,Total,Colombia,Americas,South America,2024,23.06322
+CPV,grad_ict,Female,Cabo Verde,Africa,Western Africa,2018,1.20219
+CPV,grad_ict,Male,Cabo Verde,Africa,Western Africa,2018,2.77228
+CPV,grad_ict,Total,Cabo Verde,Africa,Western Africa,2018,1.76056
+CPV,grad_stem,Female,Cabo Verde,Africa,Western Africa,2018,10.60109
+CPV,grad_stem,Male,Cabo Verde,Africa,Western Africa,2018,26.13861
+CPV,grad_stem,Total,Cabo Verde,Africa,Western Africa,2018,16.12676
+CRI,grad_ict,Female,Costa Rica,Americas,Central America,2023,2.42103
+CRI,grad_ict,Male,Costa Rica,Americas,Central America,2023,10.81534
+CRI,grad_ict,Total,Costa Rica,Americas,Central America,2023,6.14141
+CRI,grad_stem,Female,Costa Rica,Americas,Central America,2023,10.68555
+CRI,grad_stem,Male,Costa Rica,Americas,Central America,2023,25.25052
+CRI,grad_stem,Total,Costa Rica,Americas,Central America,2023,17.14079
+CUB,grad_ict,Female,Cuba,Americas,Caribbean,2024,1.06888
+CUB,grad_ict,Male,Cuba,Americas,Caribbean,2024,4.05651
+CUB,grad_ict,Total,Cuba,Americas,Caribbean,2024,2.04291
+CUB,grad_stem,Female,Cuba,Americas,Caribbean,2024,3.9271
+CUB,grad_stem,Male,Cuba,Americas,Caribbean,2024,14.17314
+CUB,grad_stem,Total,Cuba,Americas,Caribbean,2024,7.26752
+CYP,grad_ict,Female,Cyprus,Asia,Western Asia,2024,1.26437
+CYP,grad_ict,Male,Cyprus,Asia,Western Asia,2024,6.9471
+CYP,grad_ict,Total,Cyprus,Asia,Western Asia,2024,3.25949
+CYP,grad_stem,Female,Cyprus,Asia,Western Asia,2024,5.66667
+CYP,grad_stem,Male,Cyprus,Asia,Western Asia,2024,20.16146
+CYP,grad_stem,Total,Cyprus,Asia,Western Asia,2024,10.75558
+CZE,grad_ict,Female,Czechia,Europe,Eastern Europe,2024,1.75858
+CZE,grad_ict,Male,Czechia,Europe,Eastern Europe,2024,12.5632
+CZE,grad_ict,Total,Czechia,Europe,Eastern Europe,2024,6.03419
+CZE,grad_stem,Female,Czechia,Europe,Eastern Europe,2024,13.58184
+CZE,grad_stem,Male,Czechia,Europe,Eastern Europe,2024,40.02679
+CZE,grad_stem,Total,Czechia,Europe,Eastern Europe,2024,24.04664
+DEU,grad_ict,Female,Germany,Europe,Western Europe,2024,2.87918
+DEU,grad_ict,Male,Germany,Europe,Western Europe,2024,9.78291
+DEU,grad_ict,Total,Germany,Europe,Western Europe,2024,6.23258
+DEU,grad_stem,Female,Germany,Europe,Western Europe,2024,19.97423
+DEU,grad_stem,Male,Germany,Europe,Western Europe,2024,52.48281
+DEU,grad_stem,Total,Germany,Europe,Western Europe,2024,35.76484
+DNK,grad_ict,Female,Denmark,Europe,Northern Europe,2024,2.67676
+DNK,grad_ict,Male,Denmark,Europe,Northern Europe,2024,9.94736
+DNK,grad_ict,Total,Denmark,Europe,Northern Europe,2024,5.78634
+DNK,grad_stem,Female,Denmark,Europe,Northern Europe,2024,16.16745
+DNK,grad_stem,Male,Denmark,Europe,Northern Europe,2024,37.85261
+DNK,grad_stem,Total,Denmark,Europe,Northern Europe,2024,25.44202
+DOM,grad_ict,Female,Dominican Republic,Americas,Caribbean,2025,1.74991
+DOM,grad_ict,Male,Dominican Republic,Americas,Caribbean,2025,14.27541
+DOM,grad_ict,Total,Dominican Republic,Americas,Caribbean,2025,5.63912
+DOM,grad_stem,Female,Dominican Republic,Americas,Caribbean,2025,6.42406
+DOM,grad_stem,Male,Dominican Republic,Americas,Caribbean,2025,30.1845
+DOM,grad_stem,Total,Dominican Republic,Americas,Caribbean,2025,13.80177
+DZA,grad_ict,Female,Algeria,Africa,Northern Africa,2025,2.8753
+DZA,grad_ict,Male,Algeria,Africa,Northern Africa,2025,11.00903
+DZA,grad_ict,Total,Algeria,Africa,Northern Africa,2025,6.04306
+DZA,grad_stem,Female,Algeria,Africa,Northern Africa,2025,26.71802
+DZA,grad_stem,Male,Algeria,Africa,Northern Africa,2025,35.78927
+DZA,grad_stem,Total,Algeria,Africa,Northern Africa,2025,30.25091
+ECU,grad_ict,Female,Ecuador,Americas,South America,2024,1.61086
+ECU,grad_ict,Male,Ecuador,Americas,South America,2024,6.52442
+ECU,grad_ict,Total,Ecuador,Americas,South America,2024,3.71651
+ECU,grad_stem,Female,Ecuador,Americas,South America,2024,9.22735
+ECU,grad_stem,Male,Ecuador,Americas,South America,2024,28.88078
+ECU,grad_stem,Total,Ecuador,Americas,South America,2024,17.64959
+EGY,grad_ict,Female,"Egypt, Arab Rep.",Africa,Northern Africa,2025,1.89199
+EGY,grad_ict,Male,"Egypt, Arab Rep.",Africa,Northern Africa,2025,3.51486
+EGY,grad_ict,Total,"Egypt, Arab Rep.",Africa,Northern Africa,2025,2.65761
+EGY,grad_stem,Female,"Egypt, Arab Rep.",Africa,Northern Africa,2025,11.50473
+EGY,grad_stem,Male,"Egypt, Arab Rep.",Africa,Northern Africa,2025,17.05703
+EGY,grad_stem,Total,"Egypt, Arab Rep.",Africa,Northern Africa,2025,14.12413
+ERI,grad_ict,Male,Eritrea,Africa,Eastern Africa,2016,0.55453
+ERI,grad_ict,Total,Eritrea,Africa,Eastern Africa,2016,0.34951
+ERI,grad_stem,Female,Eritrea,Africa,Eastern Africa,2016,21.84874
+ERI,grad_stem,Male,Eritrea,Africa,Eastern Africa,2016,33.27172
+ERI,grad_stem,Total,Eritrea,Africa,Eastern Africa,2016,29.04854
+ESP,grad_ict,Female,Spain,Europe,Southern Europe,2023,1.33673
+ESP,grad_ict,Male,Spain,Europe,Southern Europe,2023,11.49119
+ESP,grad_ict,Total,Spain,Europe,Southern Europe,2023,5.67995
+ESP,grad_stem,Female,Spain,Europe,Southern Europe,2023,10.11623
+ESP,grad_stem,Male,Spain,Europe,Southern Europe,2023,36.15937
+ESP,grad_stem,Total,Spain,Europe,Southern Europe,2023,21.25529
+EST,grad_ict,Female,Estonia,Europe,Northern Europe,2024,5.2979
+EST,grad_ict,Male,Estonia,Europe,Northern Europe,2024,16.82963
+EST,grad_ict,Total,Estonia,Europe,Northern Europe,2024,9.42336
+EST,grad_stem,Female,Estonia,Europe,Northern Europe,2024,17.47813
+EST,grad_stem,Male,Estonia,Europe,Northern Europe,2024,44.14815
+EST,grad_stem,Total,Estonia,Europe,Northern Europe,2024,27.01929
+FIN,grad_ict,Female,Finland,Europe,Northern Europe,2023,3.71322
+FIN,grad_ict,Male,Finland,Europe,Northern Europe,2023,15.7286
+FIN,grad_ict,Total,Finland,Europe,Northern Europe,2023,8.34245
+FIN,grad_stem,Female,Finland,Europe,Northern Europe,2023,15.80661
+FIN,grad_stem,Male,Finland,Europe,Northern Europe,2023,50.69594
+FIN,grad_stem,Total,Finland,Europe,Northern Europe,2023,29.24862
+FJI,grad_ict,Female,Fiji,Oceania,Melanesia,2019,0.897832817
+FJI,grad_ict,Male,Fiji,Oceania,Melanesia,2019,2.834572491
+FJI,grad_ict,Total,Fiji,Oceania,Melanesia,2019,1.672240803
+FJI,grad_stem,Female,Fiji,Oceania,Melanesia,2019,13.74613003
+FJI,grad_stem,Male,Fiji,Oceania,Melanesia,2019,22.25836431
+FJI,grad_stem,Total,Fiji,Oceania,Melanesia,2019,17.14975845
+FRA,grad_ict,Female,France,Europe,Western Europe,2024,1.35364
+FRA,grad_ict,Male,France,Europe,Western Europe,2024,7.58352
+FRA,grad_ict,Total,France,Europe,Western Europe,2024,4.0157
+FRA,grad_stem,Female,France,Europe,Western Europe,2024,14.64783
+FRA,grad_stem,Male,France,Europe,Western Europe,2024,38.13368
+FRA,grad_stem,Total,France,Europe,Western Europe,2024,24.68347
+GBR,grad_ict,Female,United Kingdom,Europe,Northern Europe,2024,3.20027
+GBR,grad_ict,Male,United Kingdom,Europe,Northern Europe,2024,10.62452
+GBR,grad_ict,Total,United Kingdom,Europe,Northern Europe,2024,6.37522
+GBR,grad_stem,Female,United Kingdom,Europe,Northern Europe,2024,14.18313
+GBR,grad_stem,Male,United Kingdom,Europe,Northern Europe,2024,34.88886
+GBR,grad_stem,Total,United Kingdom,Europe,Northern Europe,2024,23.03785
+GEO,grad_ict,Female,Georgia,Asia,Western Asia,2025,1.20569
+GEO,grad_ict,Male,Georgia,Asia,Western Asia,2025,6.73206
+GEO,grad_ict,Total,Georgia,Asia,Western Asia,2025,3.40231
+GEO,grad_stem,Female,Georgia,Asia,Western Asia,2025,10.6576
+GEO,grad_stem,Male,Georgia,Asia,Western Asia,2025,22.48491
+GEO,grad_stem,Total,Georgia,Asia,Western Asia,2025,15.35873
+GHA,grad_ict,Female,Ghana,Africa,Western Africa,2024,1.89785
+GHA,grad_ict,Male,Ghana,Africa,Western Africa,2024,9.55602
+GHA,grad_ict,Total,Ghana,Africa,Western Africa,2024,5.88185
+GHA,grad_stem,Female,Ghana,Africa,Western Africa,2024,8.5837
+GHA,grad_stem,Male,Ghana,Africa,Western Africa,2024,28.05123
+GHA,grad_stem,Total,Ghana,Africa,Western Africa,2024,18.71125
+GIN,grad_ict,Female,Guinea,Africa,Western Africa,2020,4.850621014
+GIN,grad_ict,Male,Guinea,Africa,Western Africa,2020,4.620316822
+GIN,grad_ict,Total,Guinea,Africa,Western Africa,2020,4.683069606
+GIN,grad_stem,Female,Guinea,Africa,Western Africa,2020,19.10036925
+GIN,grad_stem,Male,Guinea,Africa,Western Africa,2020,24.43424692
+GIN,grad_stem,Total,Guinea,Africa,Western Africa,2020,22.98088356
+GMB,grad_ict,Female,"Gambia, The",Africa,Western Africa,2025,0.64424
+GMB,grad_ict,Male,"Gambia, The",Africa,Western Africa,2025,2.10665
+GMB,grad_ict,Total,"Gambia, The",Africa,Western Africa,2025,1.40604
+GMB,grad_stem,Female,"Gambia, The",Africa,Western Africa,2025,1.21689
+GMB,grad_stem,Male,"Gambia, The",Africa,Western Africa,2025,3.4233
+GMB,grad_stem,Total,"Gambia, The",Africa,Western Africa,2025,2.36626
+GNQ,grad_stem,Female,Equatorial Guinea,Africa,Middle Africa,2020,43.03797468
+GNQ,grad_stem,Male,Equatorial Guinea,Africa,Middle Africa,2020,12.27722772
+GNQ,grad_stem,Total,Equatorial Guinea,Africa,Middle Africa,2020,16.43835616
+GRC,grad_ict,Female,Greece,Europe,Southern Europe,2024,2.20042
+GRC,grad_ict,Male,Greece,Europe,Southern Europe,2024,6.32637
+GRC,grad_ict,Total,Greece,Europe,Southern Europe,2024,3.84558
+GRC,grad_stem,Female,Greece,Europe,Southern Europe,2024,18.35026
+GRC,grad_stem,Male,Greece,Europe,Southern Europe,2024,38.71388
+GRC,grad_stem,Total,Greece,Europe,Southern Europe,2024,26.46994
+GRD,grad_ict,Female,Grenada,Americas,Caribbean,2018,1.48478
+GRD,grad_ict,Male,Grenada,Americas,Caribbean,2018,5.81717
+GRD,grad_ict,Total,Grenada,Americas,Caribbean,2018,3.41564
+GRD,grad_stem,Female,Grenada,Americas,Caribbean,2018,11.58129
+GRD,grad_stem,Male,Grenada,Americas,Caribbean,2018,20.77562
+GRD,grad_stem,Total,Grenada,Americas,Caribbean,2018,15.67901
+GTM,grad_ict,Female,Guatemala,Americas,Central America,2025,1.15684
+GTM,grad_ict,Male,Guatemala,Americas,Central America,2025,9.42197
+GTM,grad_ict,Total,Guatemala,Americas,Central America,2025,4.26776
+GTM,grad_stem,Female,Guatemala,Americas,Central America,2025,5.27277
+GTM,grad_stem,Male,Guatemala,Americas,Central America,2025,20.22597
+GTM,grad_stem,Total,Guatemala,Americas,Central America,2025,10.90101
+GUY,grad_ict,Female,Guyana,Americas,South America,2024,2.091836735
+GUY,grad_ict,Male,Guyana,Americas,South America,2024,11.05371901
+GUY,grad_ict,Total,Guyana,Americas,South America,2024,5.054644809
+GUY,grad_stem,Female,Guyana,Americas,South America,2024,15.76530612
+GUY,grad_stem,Male,Guyana,Americas,South America,2024,44.21487603
+GUY,grad_stem,Total,Guyana,Americas,South America,2024,25.17076503
+HND,grad_ict,Female,Honduras,Americas,Central America,2025,2.63908
+HND,grad_ict,Male,Honduras,Americas,Central America,2025,10.14655
+HND,grad_ict,Total,Honduras,Americas,Central America,2025,5.43297
+HND,grad_stem,Female,Honduras,Americas,Central America,2025,12.36655
+HND,grad_stem,Male,Honduras,Americas,Central America,2025,28.86229
+HND,grad_stem,Total,Honduras,Americas,Central America,2025,18.50541
+HRV,grad_ict,Female,Croatia,Europe,Southern Europe,2024,1.93874
+HRV,grad_ict,Male,Croatia,Europe,Southern Europe,2024,11.34045
+HRV,grad_ict,Total,Croatia,Europe,Southern Europe,2024,5.57903
+HRV,grad_stem,Female,Croatia,Europe,Southern Europe,2024,17.36371
+HRV,grad_stem,Male,Croatia,Europe,Southern Europe,2024,44.64215
+HRV,grad_stem,Total,Croatia,Europe,Southern Europe,2024,27.92578
+HUN,grad_ict,Female,Hungary,Europe,Eastern Europe,2024,2.01424
+HUN,grad_ict,Male,Hungary,Europe,Eastern Europe,2024,13.65731
+HUN,grad_ict,Total,Hungary,Europe,Eastern Europe,2024,6.80239
+HUN,grad_stem,Female,Hungary,Europe,Eastern Europe,2024,10.80033
+HUN,grad_stem,Male,Hungary,Europe,Eastern Europe,2024,38.4653
+HUN,grad_stem,Total,Hungary,Europe,Eastern Europe,2024,22.1774
+IDN,grad_ict,Female,Indonesia,Asia,South-eastern Asia,2018,4.881110629
+IDN,grad_ict,Male,Indonesia,Asia,South-eastern Asia,2018,13.05311669
+IDN,grad_ict,Total,Indonesia,Asia,South-eastern Asia,2018,8.259059435
+IDN,grad_stem,Female,Indonesia,Asia,South-eastern Asia,2018,12.39080645
+IDN,grad_stem,Male,Indonesia,Asia,South-eastern Asia,2018,29.39282724
+IDN,grad_stem,Total,Indonesia,Asia,South-eastern Asia,2018,19.41869598
+IND,grad_ict,Female,India,Asia,Southern Asia,2023,3.281655601
+IND,grad_ict,Male,India,Asia,Southern Asia,2023,4.5574515
+IND,grad_ict,Total,India,Asia,Southern Asia,2023,3.89585899
+IND,grad_stem,Female,India,Asia,Southern Asia,2023,23.05060775
+IND,grad_stem,Male,India,Asia,Southern Asia,2023,31.43209399
+IND,grad_stem,Total,India,Asia,Southern Asia,2023,27.08568676
+IRL,grad_ict,Female,Ireland,Europe,Northern Europe,2024,5.12848
+IRL,grad_ict,Male,Ireland,Europe,Northern Europe,2024,13.21061
+IRL,grad_ict,Total,Ireland,Europe,Northern Europe,2024,8.58006
+IRL,grad_stem,Female,Ireland,Europe,Northern Europe,2024,16.41719
+IRL,grad_stem,Male,Ireland,Europe,Northern Europe,2024,38.49869
+IRL,grad_stem,Total,Ireland,Europe,Northern Europe,2024,25.84739
+IRN,grad_ict,Female,"Iran, Islamic Rep.",Asia,Southern Asia,2021,4.02132
+IRN,grad_ict,Male,"Iran, Islamic Rep.",Asia,Southern Asia,2021,5.316
+IRN,grad_ict,Total,"Iran, Islamic Rep.",Asia,Southern Asia,2021,4.71133
+IRN,grad_stem,Female,"Iran, Islamic Rep.",Asia,Southern Asia,2021,24.95503
+IRN,grad_stem,Male,"Iran, Islamic Rep.",Asia,Southern Asia,2021,43.83738
+IRN,grad_stem,Total,"Iran, Islamic Rep.",Asia,Southern Asia,2021,35.01845
+ISL,grad_ict,Female,Iceland,Europe,Northern Europe,2023,1.00671
+ISL,grad_ict,Male,Iceland,Europe,Northern Europe,2023,9.94854
+ISL,grad_ict,Total,Iceland,Europe,Northern Europe,2023,3.78801
+ISL,grad_stem,Female,Iceland,Europe,Northern Europe,2023,10.66082
+ISL,grad_stem,Male,Iceland,Europe,Northern Europe,2023,30.93196
+ISL,grad_stem,Total,Iceland,Europe,Northern Europe,2023,16.96603
+ISR,grad_ict,Female,Israel,Asia,Western Asia,2024,4.7586
+ISR,grad_ict,Male,Israel,Asia,Western Asia,2024,13.7231
+ISR,grad_ict,Total,Israel,Asia,Western Asia,2024,8.15449
+ISR,grad_stem,Female,Israel,Asia,Western Asia,2024,16.82692
+ISR,grad_stem,Male,Israel,Asia,Western Asia,2024,48.0705
+ISR,grad_stem,Total,Israel,Asia,Western Asia,2024,28.66246
+ITA,grad_ict,Female,Italy,Europe,Southern Europe,2024,0.5049
+ITA,grad_ict,Male,Italy,Europe,Southern Europe,2024,3.15849
+ITA,grad_ict,Total,Italy,Europe,Southern Europe,2024,1.61593
+ITA,grad_stem,Female,Italy,Europe,Southern Europe,2024,15.80223
+ITA,grad_stem,Male,Italy,Europe,Southern Europe,2024,33.54826
+ITA,grad_stem,Total,Italy,Europe,Southern Europe,2024,23.2323
+JOR,grad_ict,Female,Jordan,Asia,Western Asia,2024,5.59252
+JOR,grad_ict,Male,Jordan,Asia,Western Asia,2024,12.22241
+JOR,grad_ict,Total,Jordan,Asia,Western Asia,2024,8.25465
+JOR,grad_stem,Female,Jordan,Asia,Western Asia,2024,16.23239
+JOR,grad_stem,Male,Jordan,Asia,Western Asia,2024,30.76261
+JOR,grad_stem,Total,Jordan,Asia,Western Asia,2024,22.06677
+KAZ,grad_ict,Female,Kazakhstan,Asia,Central Asia,2026,3.211098845
+KAZ,grad_ict,Male,Kazakhstan,Asia,Central Asia,2026,12.40657698
+KAZ,grad_ict,Total,Kazakhstan,Asia,Central Asia,2026,7.197965212
+KAZ,grad_stem,Female,Kazakhstan,Asia,Central Asia,2026,13.14509452
+KAZ,grad_stem,Male,Kazakhstan,Asia,Central Asia,2026,39.48291532
+KAZ,grad_stem,Total,Kazakhstan,Asia,Central Asia,2026,24.56433454
+KEN,grad_ict,Female,Kenya,Africa,Eastern Africa,2024,4.901569945
+KEN,grad_ict,Male,Kenya,Africa,Eastern Africa,2024,8.628556943
+KEN,grad_ict,Total,Kenya,Africa,Eastern Africa,2024,6.933061584
+KEN,grad_stem,Female,Kenya,Africa,Eastern Africa,2024,13.96055204
+KEN,grad_stem,Male,Kenya,Africa,Eastern Africa,2024,25.23924203
+KEN,grad_stem,Total,Kenya,Africa,Eastern Africa,2024,20.1082967
+KGZ,grad_ict,Female,Kyrgyz Republic,Asia,Central Asia,2026,3.607630493
+KGZ,grad_ict,Male,Kyrgyz Republic,Asia,Central Asia,2026,10.21716894
+KGZ,grad_ict,Total,Kyrgyz Republic,Asia,Central Asia,2026,6.139333022
+KGZ,grad_stem,Female,Kyrgyz Republic,Asia,Central Asia,2026,10.22202682
+KGZ,grad_stem,Male,Kyrgyz Republic,Asia,Central Asia,2026,33.2874341
+KGZ,grad_stem,Total,Kyrgyz Republic,Asia,Central Asia,2026,19.05694781
+KHM,grad_ict,Female,Cambodia,Asia,South-eastern Asia,2019,4.968004654
+KHM,grad_ict,Male,Cambodia,Asia,South-eastern Asia,2019,14.54609458
+KHM,grad_ict,Total,Cambodia,Asia,South-eastern Asia,2019,9.736719115
+KHM,grad_stem,Female,Cambodia,Asia,South-eastern Asia,2019,12.79813845
+KHM,grad_stem,Male,Cambodia,Asia,South-eastern Asia,2019,33.69969101
+KHM,grad_stem,Total,Cambodia,Asia,South-eastern Asia,2019,23.204549
+KOR,grad_ict,Female,"Korea, Rep.",Asia,Eastern Asia,2024,2.99705
+KOR,grad_ict,Male,"Korea, Rep.",Asia,Eastern Asia,2024,8.16765
+KOR,grad_ict,Total,"Korea, Rep.",Asia,Eastern Asia,2024,5.50079
+KOR,grad_stem,Female,"Korea, Rep.",Asia,Eastern Asia,2024,16.64262
+KOR,grad_stem,Male,"Korea, Rep.",Asia,Eastern Asia,2024,46.36725
+KOR,grad_stem,Total,"Korea, Rep.",Asia,Eastern Asia,2024,31.03605
+LAO,grad_ict,Female,Lao PDR,Asia,South-eastern Asia,2019,6.206392451
+LAO,grad_ict,Male,Lao PDR,Asia,South-eastern Asia,2019,10.94185797
+LAO,grad_ict,Total,Lao PDR,Asia,South-eastern Asia,2019,8.487186553
+LAO,grad_stem,Female,Lao PDR,Asia,South-eastern Asia,2019,12.95767161
+LAO,grad_stem,Male,Lao PDR,Asia,South-eastern Asia,2019,34.10569978
+LAO,grad_stem,Total,Lao PDR,Asia,South-eastern Asia,2019,23.14342794
+LBN,grad_ict,Total,Lebanon,Asia,Western Asia,2023,8.84623
+LBN,grad_stem,Total,Lebanon,Asia,Western Asia,2023,30.56483
+LCA,grad_ict,Female,St. Lucia,Americas,Caribbean,2023,3.15079
+LCA,grad_ict,Male,St. Lucia,Americas,Caribbean,2023,13.96055
+LCA,grad_ict,Total,St. Lucia,Americas,Caribbean,2023,6.72691
+LCA,grad_stem,Female,St. Lucia,Americas,Caribbean,2023,5.55139
+LCA,grad_stem,Male,St. Lucia,Americas,Caribbean,2023,32.16995
+LCA,grad_stem,Total,St. Lucia,Americas,Caribbean,2023,14.35743
+LIE,grad_stem,Female,Liechtenstein,Europe,Western Europe,2020,44.59459
+LIE,grad_stem,Male,Liechtenstein,Europe,Western Europe,2020,20.71429
+LIE,grad_stem,Total,Liechtenstein,Europe,Western Europe,2020,28.97196
+LKA,grad_ict,Female,Sri Lanka,Asia,Southern Asia,2023,5.876762644
+LKA,grad_ict,Male,Sri Lanka,Asia,Southern Asia,2023,14.95012071
+LKA,grad_ict,Total,Sri Lanka,Asia,Southern Asia,2023,9.14824426
+LKA,grad_stem,Female,Sri Lanka,Asia,Southern Asia,2023,16.61315593
+LKA,grad_stem,Male,Sri Lanka,Asia,Southern Asia,2023,40.95567804
+LKA,grad_stem,Total,Sri Lanka,Asia,Southern Asia,2023,25.39007325
+LSO,grad_ict,Female,Lesotho,Africa,Southern Africa,2018,2.561287962
+LSO,grad_ict,Male,Lesotho,Africa,Southern Africa,2018,8.178438662
+LSO,grad_ict,Total,Lesotho,Africa,Southern Africa,2018,4.852686308
+LSO,grad_stem,Female,Lesotho,Africa,Southern Africa,2018,6.439809733
+LSO,grad_stem,Male,Lesotho,Africa,Southern Africa,2018,28.30589485
+LSO,grad_stem,Total,Lesotho,Africa,Southern Africa,2018,15.35961872
+LTU,grad_ict,Female,Lithuania,Europe,Northern Europe,2023,1.40505
+LTU,grad_ict,Male,Lithuania,Europe,Northern Europe,2023,10.80893
+LTU,grad_ict,Total,Lithuania,Europe,Northern Europe,2023,4.97955
+LTU,grad_stem,Female,Lithuania,Europe,Northern Europe,2023,11.4675
+LTU,grad_stem,Male,Lithuania,Europe,Northern Europe,2023,43.61764
+LTU,grad_stem,Total,Lithuania,Europe,Northern Europe,2023,23.68803
+LUX,grad_ict,Female,Luxembourg,Europe,Western Europe,2023,3.88601
+LUX,grad_ict,Male,Luxembourg,Europe,Western Europe,2023,15.93663
+LUX,grad_ict,Total,Luxembourg,Europe,Western Europe,2023,9.68176
+LUX,grad_stem,Female,Luxembourg,Europe,Western Europe,2023,15.02591
+LUX,grad_stem,Male,Luxembourg,Europe,Western Europe,2023,34.20317
+LUX,grad_stem,Total,Luxembourg,Europe,Western Europe,2023,24.24922
+LVA,grad_ict,Female,Latvia,Europe,Northern Europe,2024,2.3938
+LVA,grad_ict,Male,Latvia,Europe,Northern Europe,2024,16.23391
+LVA,grad_ict,Total,Latvia,Europe,Northern Europe,2024,7.09888
+LVA,grad_stem,Female,Latvia,Europe,Northern Europe,2024,10.27197
+LVA,grad_stem,Male,Latvia,Europe,Northern Europe,2024,38.42461
+LVA,grad_stem,Total,Latvia,Europe,Northern Europe,2024,19.84274
+MAC,grad_ict,Female,"Macao SAR, China",Asia,Eastern Asia,2025,3.89522
+MAC,grad_ict,Male,"Macao SAR, China",Asia,Eastern Asia,2025,13.39246
+MAC,grad_ict,Total,"Macao SAR, China",Asia,Eastern Asia,2025,8.00794
+MAC,grad_stem,Female,"Macao SAR, China",Asia,Eastern Asia,2025,7.18076
+MAC,grad_stem,Male,"Macao SAR, China",Asia,Eastern Asia,2025,20.85735
+MAC,grad_stem,Total,"Macao SAR, China",Asia,Eastern Asia,2025,13.10332
+MAR,grad_ict,Female,Morocco,Africa,Northern Africa,2024,6.66981
+MAR,grad_ict,Male,Morocco,Africa,Northern Africa,2024,13.46281
+MAR,grad_ict,Total,Morocco,Africa,Northern Africa,2024,9.7082
+MAR,grad_stem,Female,Morocco,Africa,Northern Africa,2024,23.31
+MAR,grad_stem,Male,Morocco,Africa,Northern Africa,2024,37.68975
+MAR,grad_stem,Total,Morocco,Africa,Northern Africa,2024,29.74182
+MDA,grad_ict,Female,Moldova,Europe,Eastern Europe,2025,2.36524
+MDA,grad_ict,Male,Moldova,Europe,Eastern Europe,2025,11.82594
+MDA,grad_ict,Total,Moldova,Europe,Eastern Europe,2025,5.89396
+MDA,grad_stem,Female,Moldova,Europe,Eastern Europe,2025,7.89768
+MDA,grad_stem,Male,Moldova,Europe,Eastern Europe,2025,27.57679
+MDA,grad_stem,Total,Moldova,Europe,Eastern Europe,2025,15.23773
+MDG,grad_ict,Female,Madagascar,Africa,Eastern Africa,2024,4.587824061
+MDG,grad_ict,Male,Madagascar,Africa,Eastern Africa,2024,12.03096745
+MDG,grad_ict,Total,Madagascar,Africa,Eastern Africa,2024,8.027367212
+MDG,grad_stem,Female,Madagascar,Africa,Eastern Africa,2024,14.94805321
+MDG,grad_stem,Male,Madagascar,Africa,Eastern Africa,2024,32.15981013
+MDG,grad_stem,Total,Madagascar,Africa,Eastern Africa,2024,22.90176007
+MDV,grad_ict,Female,Maldives,Asia,Southern Asia,2025,1.109835438
+MDV,grad_ict,Male,Maldives,Asia,Southern Asia,2025,11.36950904
+MDV,grad_ict,Total,Maldives,Asia,Southern Asia,2025,4.266030737
+MDV,grad_stem,Female,Maldives,Asia,Southern Asia,2025,1.148105626
+MDV,grad_stem,Male,Maldives,Asia,Southern Asia,2025,16.62360034
+MDV,grad_stem,Total,Maldives,Asia,Southern Asia,2025,5.908850026
+MEX,grad_ict,Female,Mexico,Americas,Central America,2023,2.1333
+MEX,grad_ict,Male,Mexico,Americas,Central America,2023,7.17951
+MEX,grad_ict,Total,Mexico,Americas,Central America,2023,4.31802
+MEX,grad_stem,Female,Mexico,Americas,Central America,2023,14.43033
+MEX,grad_stem,Male,Mexico,Americas,Central America,2023,36.00974
+MEX,grad_stem,Total,Mexico,Americas,Central America,2023,23.77296
+MHL,grad_stem,Female,Marshall Islands,Oceania,Micronesia,2024,1.020408163
+MHL,grad_stem,Male,Marshall Islands,Oceania,Micronesia,2025,10.6870229
+MHL,grad_stem,Total,Marshall Islands,Oceania,Micronesia,2025,5.243445693
+MKD,grad_ict,Female,North Macedonia,Europe,Southern Europe,2024,7.89863
+MKD,grad_ict,Male,North Macedonia,Europe,Southern Europe,2024,16.10446
+MKD,grad_ict,Total,North Macedonia,Europe,Southern Europe,2024,11.22
+MKD,grad_stem,Female,North Macedonia,Europe,Southern Europe,2024,20.64373
+MKD,grad_stem,Male,North Macedonia,Europe,Southern Europe,2024,31.33841
+MKD,grad_stem,Total,North Macedonia,Europe,Southern Europe,2024,24.97247
+MLT,grad_ict,Female,Malta,Europe,Southern Europe,2023,1.45386
+MLT,grad_ict,Male,Malta,Europe,Southern Europe,2023,10.79663
+MLT,grad_ict,Total,Malta,Europe,Southern Europe,2023,5.17771
+MLT,grad_stem,Female,Malta,Europe,Southern Europe,2023,7.75393
+MLT,grad_stem,Male,Malta,Europe,Southern Europe,2023,23.94615
+MLT,grad_stem,Total,Malta,Europe,Southern Europe,2023,14.20783
+MMR,grad_ict,Female,Myanmar,Asia,South-eastern Asia,2018,2.19513
+MMR,grad_ict,Male,Myanmar,Asia,South-eastern Asia,2018,2.0635
+MMR,grad_ict,Total,Myanmar,Asia,South-eastern Asia,2018,2.15034
+MMR,grad_stem,Female,Myanmar,Asia,South-eastern Asia,2018,31.00917
+MMR,grad_stem,Male,Myanmar,Asia,South-eastern Asia,2018,38.8227
+MMR,grad_stem,Total,Myanmar,Asia,South-eastern Asia,2018,33.6678
+MNE,grad_ict,Female,Montenegro,Europe,Southern Europe,2019,1.78694
+MNE,grad_ict,Male,Montenegro,Europe,Southern Europe,2019,8.31758
+MNE,grad_ict,Total,Montenegro,Europe,Southern Europe,2019,4.53641
+MNE,grad_stem,Female,Montenegro,Europe,Southern Europe,2019,15.7732
+MNE,grad_stem,Male,Montenegro,Europe,Southern Europe,2019,26.89036
+MNE,grad_stem,Total,Montenegro,Europe,Southern Europe,2019,20.45364
+MNG,grad_ict,Female,Mongolia,Asia,Eastern Asia,2025,2.287564068
+MNG,grad_ict,Male,Mongolia,Asia,Eastern Asia,2025,9.451219512
+MNG,grad_ict,Total,Mongolia,Asia,Eastern Asia,2025,4.771806167
+MNG,grad_stem,Female,Mongolia,Asia,Eastern Asia,2025,10.22390073
+MNG,grad_stem,Male,Mongolia,Asia,Eastern Asia,2025,34.94918699
+MNG,grad_stem,Total,Mongolia,Asia,Eastern Asia,2025,18.79823789
+MOZ,grad_ict,Female,Mozambique,Africa,Eastern Africa,2018,0.56413
+MOZ,grad_ict,Male,Mozambique,Africa,Eastern Africa,2018,2.10682
+MOZ,grad_ict,Total,Mozambique,Africa,Eastern Africa,2018,1.33857
+MOZ,grad_stem,Female,Mozambique,Africa,Eastern Africa,2018,5.61639
+MOZ,grad_stem,Male,Mozambique,Africa,Eastern Africa,2018,13.47214
+MOZ,grad_stem,Total,Mozambique,Africa,Eastern Africa,2018,9.56001
+MRT,grad_ict,Female,Mauritania,Africa,Western Africa,2020,6.52174
+MRT,grad_ict,Male,Mauritania,Africa,Western Africa,2020,4.51128
+MRT,grad_ict,Total,Mauritania,Africa,Western Africa,2020,5.13898
+MRT,grad_stem,Female,Mauritania,Africa,Western Africa,2020,36.74948
+MRT,grad_stem,Male,Mauritania,Africa,Western Africa,2020,33.55263
+MRT,grad_stem,Total,Mauritania,Africa,Western Africa,2020,34.55074
+MUS,grad_ict,Female,Mauritius,Africa,Eastern Africa,2025,6.76871
+MUS,grad_ict,Male,Mauritius,Africa,Eastern Africa,2025,20.92109
+MUS,grad_ict,Total,Mauritius,Africa,Eastern Africa,2025,12.10677
+MUS,grad_stem,Female,Mauritius,Africa,Eastern Africa,2025,11.42857
+MUS,grad_stem,Male,Mauritius,Africa,Eastern Africa,2025,32.04156
+MUS,grad_stem,Total,Mauritius,Africa,Eastern Africa,2025,19.20347
+MYS,grad_ict,Female,Malaysia,Asia,South-eastern Asia,2025,5.897084918
+MYS,grad_ict,Male,Malaysia,Asia,South-eastern Asia,2025,13.94395757
+MYS,grad_ict,Total,Malaysia,Asia,South-eastern Asia,2025,9.251934753
+MYS,grad_stem,Female,Malaysia,Asia,South-eastern Asia,2025,22.64993663
+MYS,grad_stem,Male,Malaysia,Asia,South-eastern Asia,2025,45.88686576
+MYS,grad_stem,Total,Malaysia,Asia,South-eastern Asia,2025,32.33772607
+NAM,grad_ict,Female,Namibia,Africa,Southern Africa,2024,2.141209045
+NAM,grad_ict,Male,Namibia,Africa,Southern Africa,2024,10.8040201
+NAM,grad_ict,Total,Namibia,Africa,Southern Africa,2024,4.791493178
+NAM,grad_stem,Female,Namibia,Africa,Southern Africa,2024,6.100599908
+NAM,grad_stem,Male,Namibia,Africa,Southern Africa,2024,23.11557789
+NAM,grad_stem,Total,Namibia,Africa,Southern Africa,2024,11.30613029
+NER,grad_ict,Female,Niger,Africa,Western Africa,2019,2.75912
+NER,grad_ict,Male,Niger,Africa,Western Africa,2019,3.46126
+NER,grad_ict,Total,Niger,Africa,Western Africa,2019,3.23433
+NER,grad_stem,Female,Niger,Africa,Western Africa,2019,6.20438
+NER,grad_stem,Male,Niger,Africa,Western Africa,2019,15.27415
+NER,grad_stem,Total,Niger,Africa,Western Africa,2019,12.34282
+NIC,grad_ict,Female,Nicaragua,Americas,Central America,2023,1.14007
+NIC,grad_ict,Male,Nicaragua,Americas,Central America,2023,4.34783
+NIC,grad_ict,Total,Nicaragua,Americas,Central America,2023,2.46432
+NIC,grad_stem,Female,Nicaragua,Americas,Central America,2023,12.90403
+NIC,grad_stem,Male,Nicaragua,Americas,Central America,2023,28.97363
+NIC,grad_stem,Total,Nicaragua,Americas,Central America,2023,19.53803
+NLD,grad_ict,Female,Netherlands,Europe,Western Europe,2024,1.81213
+NLD,grad_ict,Male,Netherlands,Europe,Western Europe,2024,8.85846
+NLD,grad_ict,Total,Netherlands,Europe,Western Europe,2024,4.82056
+NLD,grad_stem,Female,Netherlands,Europe,Western Europe,2024,12.45129
+NLD,grad_stem,Male,Netherlands,Europe,Western Europe,2024,32.13235
+NLD,grad_stem,Total,Netherlands,Europe,Western Europe,2024,20.85412
+NOR,grad_ict,Female,Norway,Europe,Northern Europe,2024,3.04035
+NOR,grad_ict,Male,Norway,Europe,Northern Europe,2024,11.81436
+NOR,grad_ict,Total,Norway,Europe,Northern Europe,2024,6.77988
+NOR,grad_stem,Female,Norway,Europe,Northern Europe,2024,12.36206
+NOR,grad_stem,Male,Norway,Europe,Northern Europe,2024,39.36745
+NOR,grad_stem,Total,Norway,Europe,Northern Europe,2024,23.87189
+NPL,grad_ict,Female,Nepal,Asia,Southern Asia,2024,0.9208827
+NPL,grad_ict,Male,Nepal,Asia,Southern Asia,2024,10.50108159
+NPL,grad_ict,Total,Nepal,Asia,Southern Asia,2024,7.003607888
+NPL,grad_stem,Female,Nepal,Asia,Southern Asia,2024,19.25430962
+NPL,grad_stem,Male,Nepal,Asia,Southern Asia,2024,28.17453911
+NPL,grad_stem,Total,Nepal,Asia,Southern Asia,2024,24.91800254
+NZL,grad_ict,Female,New Zealand,Oceania,Australia and New Zealand,2024,3.76988
+NZL,grad_ict,Male,New Zealand,Oceania,Australia and New Zealand,2024,12.25665
+NZL,grad_ict,Total,New Zealand,Oceania,Australia and New Zealand,2024,6.91382
+NZL,grad_stem,Female,New Zealand,Oceania,Australia and New Zealand,2024,16.38142
+NZL,grad_stem,Male,New Zealand,Oceania,Australia and New Zealand,2024,36.82425
+NZL,grad_stem,Total,New Zealand,Oceania,Australia and New Zealand,2024,23.95449
+OMN,grad_ict,Female,Oman,Asia,Western Asia,2025,10.99732
+OMN,grad_ict,Male,Oman,Asia,Western Asia,2025,10.91933
+OMN,grad_ict,Total,Oman,Asia,Western Asia,2025,10.96809
+OMN,grad_stem,Female,Oman,Asia,Western Asia,2025,35.34048
+OMN,grad_stem,Male,Oman,Asia,Western Asia,2025,33.09784
+OMN,grad_stem,Total,Oman,Asia,Western Asia,2025,34.49987
+PAN,grad_ict,Female,Panama,Americas,Central America,2024,2.16525
+PAN,grad_ict,Male,Panama,Americas,Central America,2024,9.91707
+PAN,grad_ict,Total,Panama,Americas,Central America,2024,4.87314
+PAN,grad_stem,Female,Panama,Americas,Central America,2024,11.9417
+PAN,grad_stem,Male,Panama,Americas,Central America,2024,28.98298
+PAN,grad_stem,Total,Panama,Americas,Central America,2024,17.89461
+PER,grad_ict,Female,Peru,Americas,South America,2017,4.94986
+PER,grad_ict,Male,Peru,Americas,South America,2017,6.9523
+PER,grad_ict,Total,Peru,Americas,South America,2017,5.79122
+PER,grad_stem,Female,Peru,Americas,South America,2017,24.44179
+PER,grad_stem,Male,Peru,Americas,South America,2017,36.82034
+PER,grad_stem,Total,Peru,Americas,South America,2017,29.64282
+PHL,grad_ict,Female,Philippines,Asia,South-eastern Asia,2025,5.19324734
+PHL,grad_ict,Male,Philippines,Asia,South-eastern Asia,2025,13.45325615
+PHL,grad_ict,Total,Philippines,Asia,South-eastern Asia,2025,8.504202328
+PHL,grad_stem,Female,Philippines,Asia,South-eastern Asia,2025,13.61072386
+PHL,grad_stem,Male,Philippines,Asia,South-eastern Asia,2025,32.11033304
+PHL,grad_stem,Total,Philippines,Asia,South-eastern Asia,2025,21.02613644
+POL,grad_ict,Female,Poland,Europe,Eastern Europe,2024,1.74067
+POL,grad_ict,Male,Poland,Europe,Eastern Europe,2024,11.52133
+POL,grad_ict,Total,Poland,Europe,Eastern Europe,2024,5.10941
+POL,grad_stem,Female,Poland,Europe,Eastern Europe,2024,11.20392
+POL,grad_stem,Male,Poland,Europe,Eastern Europe,2024,33.38595
+POL,grad_stem,Total,Poland,Europe,Eastern Europe,2024,18.84404
+PRI,grad_ict,Female,Puerto Rico,Americas,Caribbean,2023,0.44211
+PRI,grad_ict,Male,Puerto Rico,Americas,Caribbean,2023,1.61041
+PRI,grad_ict,Total,Puerto Rico,Americas,Caribbean,2023,0.88735
+PRI,grad_stem,Female,Puerto Rico,Americas,Caribbean,2023,11.80481
+PRI,grad_stem,Male,Puerto Rico,Americas,Caribbean,2023,32.7585
+PRI,grad_stem,Total,Puerto Rico,Americas,Caribbean,2023,19.79031
+PRK,grad_ict,Female,"Korea, Dem. People's Rep.",Asia,Eastern Asia,2015,2.72037
+PRK,grad_ict,Male,"Korea, Dem. People's Rep.",Asia,Eastern Asia,2015,2.72747
+PRK,grad_ict,Total,"Korea, Dem. People's Rep.",Asia,Eastern Asia,2015,2.72489
+PRK,grad_stem,Female,"Korea, Dem. People's Rep.",Asia,Eastern Asia,2015,22.1555
+PRK,grad_stem,Male,"Korea, Dem. People's Rep.",Asia,Eastern Asia,2015,53.02689
+PRK,grad_stem,Total,"Korea, Dem. People's Rep.",Asia,Eastern Asia,2015,41.80296
+PRT,grad_ict,Female,Portugal,Europe,Southern Europe,2024,1.02567
+PRT,grad_ict,Male,Portugal,Europe,Southern Europe,2024,6.4377
+PRT,grad_ict,Total,Portugal,Europe,Southern Europe,2024,3.29404
+PRT,grad_stem,Female,Portugal,Europe,Southern Europe,2024,17.28496
+PRT,grad_stem,Male,Portugal,Europe,Southern Europe,2024,42.7514
+PRT,grad_stem,Total,Portugal,Europe,Southern Europe,2024,27.95886
+PSE,grad_ict,Female,West Bank and Gaza,Asia,Western Asia,2024,5.86293
+PSE,grad_ict,Male,West Bank and Gaza,Asia,Western Asia,2024,9.96288
+PSE,grad_ict,Total,West Bank and Gaza,Asia,Western Asia,2024,7.31318
+PSE,grad_stem,Female,West Bank and Gaza,Asia,Western Asia,2024,14.72989
+PSE,grad_stem,Male,West Bank and Gaza,Asia,Western Asia,2024,26.46162
+PSE,grad_stem,Total,West Bank and Gaza,Asia,Western Asia,2024,18.87969
+QAT,grad_ict,Female,Qatar,Asia,Western Asia,2025,5.17211
+QAT,grad_ict,Male,Qatar,Asia,Western Asia,2025,11.52378
+QAT,grad_ict,Total,Qatar,Asia,Western Asia,2025,7.32799
+QAT,grad_stem,Female,Qatar,Asia,Western Asia,2025,15.81951
+QAT,grad_stem,Male,Qatar,Asia,Western Asia,2025,34.53662
+QAT,grad_stem,Total,Qatar,Asia,Western Asia,2025,22.17248
+ROU,grad_ict,Female,Romania,Europe,Eastern Europe,2024,4.17483
+ROU,grad_ict,Male,Romania,Europe,Eastern Europe,2024,11.41601
+ROU,grad_ict,Total,Romania,Europe,Eastern Europe,2024,7.14179
+ROU,grad_stem,Female,Romania,Europe,Eastern Europe,2024,20.64888
+ROU,grad_stem,Male,Romania,Europe,Eastern Europe,2024,41.55849
+ROU,grad_stem,Total,Romania,Europe,Eastern Europe,2024,29.21627
+RUS,grad_ict,Total,Russian Federation,Europe,Eastern Europe,2019,5.15291
+RUS,grad_stem,Total,Russian Federation,Europe,Eastern Europe,2019,31.36274
+RWA,grad_ict,Female,Rwanda,Africa,Eastern Africa,2025,6.05483
+RWA,grad_ict,Male,Rwanda,Africa,Eastern Africa,2025,8.52118
+RWA,grad_ict,Total,Rwanda,Africa,Eastern Africa,2025,7.42477
+RWA,grad_stem,Female,Rwanda,Africa,Eastern Africa,2025,18.69515
+RWA,grad_stem,Male,Rwanda,Africa,Eastern Africa,2025,33.64369
+RWA,grad_stem,Total,Rwanda,Africa,Eastern Africa,2025,26.99834
+SAU,grad_ict,Female,Saudi Arabia,Asia,Western Asia,2025,13.58074
+SAU,grad_ict,Male,Saudi Arabia,Asia,Western Asia,2025,15.34531
+SAU,grad_ict,Total,Saudi Arabia,Asia,Western Asia,2025,14.46425
+SAU,grad_stem,Female,Saudi Arabia,Asia,Western Asia,2025,24.436
+SAU,grad_stem,Male,Saudi Arabia,Asia,Western Asia,2025,38.61312
+SAU,grad_stem,Total,Saudi Arabia,Asia,Western Asia,2025,31.5344
+SDN,grad_stem,Female,Sudan,Africa,Northern Africa,2015,27.83031
+SDN,grad_stem,Male,Sudan,Africa,Northern Africa,2015,29.37426
+SDN,grad_stem,Total,Sudan,Africa,Northern Africa,2015,28.62498
+SGP,grad_ict,Female,Singapore,Asia,South-eastern Asia,2024,5.50343
+SGP,grad_ict,Male,Singapore,Asia,South-eastern Asia,2024,16.46552
+SGP,grad_ict,Total,Singapore,Asia,South-eastern Asia,2024,10.7792
+SGP,grad_stem,Female,Singapore,Asia,South-eastern Asia,2024,21.31233
+SGP,grad_stem,Male,Singapore,Asia,South-eastern Asia,2024,51.19032
+SGP,grad_stem,Total,Singapore,Asia,South-eastern Asia,2024,35.69183
+SLE,grad_ict,Female,Sierra Leone,Africa,Western Africa,2025,5.971744034
+SLE,grad_ict,Male,Sierra Leone,Africa,Western Africa,2025,7.108375573
+SLE,grad_ict,Total,Sierra Leone,Africa,Western Africa,2025,6.535400084
+SLE,grad_stem,Female,Sierra Leone,Africa,Western Africa,2025,8.429300724
+SLE,grad_stem,Male,Sierra Leone,Africa,Western Africa,2025,13.55298093
+SLE,grad_stem,Total,Sierra Leone,Africa,Western Africa,2025,10.97013585
+SLV,grad_ict,Female,El Salvador,Americas,Central America,2023,6.96504
+SLV,grad_ict,Male,El Salvador,Americas,Central America,2023,9.27041
+SLV,grad_ict,Total,El Salvador,Americas,Central America,2023,8.03042
+SLV,grad_stem,Female,El Salvador,Americas,Central America,2023,16.6954
+SLV,grad_stem,Male,El Salvador,Americas,Central America,2023,28.97504
+SLV,grad_stem,Total,El Salvador,Americas,Central America,2023,22.37018
+SMR,grad_stem,Female,San Marino,Europe,Southern Europe,2025,17.09402
+SMR,grad_stem,Male,San Marino,Europe,Southern Europe,2025,42.73504
+SMR,grad_stem,Total,San Marino,Europe,Southern Europe,2025,29.91453
+SRB,grad_ict,Female,Serbia,Europe,Southern Europe,2025,6.30616
+SRB,grad_ict,Male,Serbia,Europe,Southern Europe,2025,17.5836
+SRB,grad_ict,Total,Serbia,Europe,Southern Europe,2025,10.62547
+SRB,grad_stem,Female,Serbia,Europe,Southern Europe,2025,25.41181
+SRB,grad_stem,Male,Serbia,Europe,Southern Europe,2025,45.80848
+SRB,grad_stem,Total,Serbia,Europe,Southern Europe,2025,33.22383
+SVK,grad_ict,Female,Slovak Republic,Europe,Eastern Europe,2023,1.38281
+SVK,grad_ict,Male,Slovak Republic,Europe,Eastern Europe,2023,10.41255
+SVK,grad_ict,Total,Slovak Republic,Europe,Eastern Europe,2023,4.83679
+SVK,grad_stem,Female,Slovak Republic,Europe,Eastern Europe,2023,11.115
+SVK,grad_stem,Male,Slovak Republic,Europe,Eastern Europe,2023,35.73043
+SVK,grad_stem,Total,Slovak Republic,Europe,Eastern Europe,2023,20.5307
+SVN,grad_ict,Female,Slovenia,Europe,Southern Europe,2024,1.70844
+SVN,grad_ict,Male,Slovenia,Europe,Southern Europe,2024,10.99135
+SVN,grad_ict,Total,Slovenia,Europe,Southern Europe,2024,5.40556
+SVN,grad_stem,Female,Slovenia,Europe,Southern Europe,2024,15.47921
+SVN,grad_stem,Male,Slovenia,Europe,Southern Europe,2024,47.55354
+SVN,grad_stem,Total,Slovenia,Europe,Southern Europe,2024,28.2535
+SWE,grad_ict,Female,Sweden,Europe,Northern Europe,2024,4.44519
+SWE,grad_ict,Male,Sweden,Europe,Northern Europe,2024,12.96668
+SWE,grad_ict,Total,Sweden,Europe,Northern Europe,2024,7.66227
+SWE,grad_stem,Female,Sweden,Europe,Northern Europe,2024,18.21458
+SWE,grad_stem,Male,Sweden,Europe,Northern Europe,2024,47.28313
+SWE,grad_stem,Total,Sweden,Europe,Northern Europe,2024,29.1887
+SXM,grad_ict,Female,Sint Maarten (Dutch part),Americas,Caribbean,2015,7.14286
+SXM,grad_ict,Male,Sint Maarten (Dutch part),Americas,Caribbean,2015,20.0
+SXM,grad_ict,Total,Sint Maarten (Dutch part),Americas,Caribbean,2015,8.51064
+SXM,grad_stem,Female,Sint Maarten (Dutch part),Americas,Caribbean,2017,3.0303
+SXM,grad_stem,Male,Sint Maarten (Dutch part),Americas,Caribbean,2022,33.33333
+SXM,grad_stem,Total,Sint Maarten (Dutch part),Americas,Caribbean,2022,5.55556
+SYC,grad_ict,Female,Seychelles,Africa,Eastern Africa,2025,2.08333
+SYC,grad_ict,Male,Seychelles,Africa,Eastern Africa,2025,13.6646
+SYC,grad_ict,Total,Seychelles,Africa,Eastern Africa,2025,5.83501
+SYC,grad_stem,Female,Seychelles,Africa,Eastern Africa,2025,13.39286
+SYC,grad_stem,Male,Seychelles,Africa,Eastern Africa,2025,37.8882
+SYC,grad_stem,Total,Seychelles,Africa,Eastern Africa,2025,21.32797
+SYR,grad_ict,Female,Syrian Arab Republic,Asia,Western Asia,2022,3.77443
+SYR,grad_ict,Male,Syrian Arab Republic,Asia,Western Asia,2022,4.75723
+SYR,grad_ict,Total,Syrian Arab Republic,Asia,Western Asia,2022,4.14038
+SYR,grad_stem,Female,Syrian Arab Republic,Asia,Western Asia,2022,29.51041
+SYR,grad_stem,Male,Syrian Arab Republic,Asia,Western Asia,2022,37.52731
+SYR,grad_stem,Total,Syrian Arab Republic,Asia,Western Asia,2022,32.49552
+TCA,grad_ict,Female,Turks and Caicos Islands,Americas,Caribbean,2024,5.063291139
+TCA,grad_ict,Male,Turks and Caicos Islands,Americas,Caribbean,2024,5.882352941
+TCA,grad_ict,Total,Turks and Caicos Islands,Americas,Caribbean,2024,5.208333333
+TCA,grad_stem,Female,Turks and Caicos Islands,Americas,Caribbean,2024,16.4556962
+TCA,grad_stem,Male,Turks and Caicos Islands,Americas,Caribbean,2024,47.05882353
+TCA,grad_stem,Total,Turks and Caicos Islands,Americas,Caribbean,2024,21.875
+TCD,grad_ict,Female,Chad,Africa,Middle Africa,2020,3.85277
+TCD,grad_ict,Male,Chad,Africa,Middle Africa,2020,3.0484
+TCD,grad_ict,Total,Chad,Africa,Middle Africa,2020,3.30061
+TCD,grad_stem,Female,Chad,Africa,Middle Africa,2020,7.87754
+TCD,grad_stem,Male,Chad,Africa,Middle Africa,2020,17.2533
+TCD,grad_stem,Total,Chad,Africa,Middle Africa,2020,14.31345
+THA,grad_ict,Female,Thailand,Asia,South-eastern Asia,2026,2.97511442
+THA,grad_ict,Male,Thailand,Asia,South-eastern Asia,2026,5.851104741
+THA,grad_ict,Total,Thailand,Asia,South-eastern Asia,2026,4.227591443
+THA,grad_stem,Female,Thailand,Asia,South-eastern Asia,2026,15.47447161
+THA,grad_stem,Male,Thailand,Asia,South-eastern Asia,2026,51.2790799
+THA,grad_stem,Total,Thailand,Asia,South-eastern Asia,2026,31.06716985
+TJK,grad_ict,Total,Tajikistan,Asia,Central Asia,2017,3.89242
+TJK,grad_stem,Total,Tajikistan,Asia,Central Asia,2017,22.03607
+TKL,grad_stem,Female,Tokelau (NZ),Oceania,Polynesia,2025,50.0
+TKL,grad_stem,Total,Tokelau (NZ),Oceania,Polynesia,2025,25.0
+TKM,grad_ict,Total,Turkmenistan,Asia,Central Asia,2025,0.01613
+TKM,grad_stem,Total,Turkmenistan,Asia,Central Asia,2025,34.89151
+TTO,grad_ict,Female,Trinidad and Tobago,Americas,Caribbean,2025,3.192881445
+TTO,grad_ict,Male,Trinidad and Tobago,Americas,Caribbean,2025,10.48859935
+TTO,grad_ict,Total,Trinidad and Tobago,Americas,Caribbean,2025,6.443186765
+TTO,grad_stem,Female,Trinidad and Tobago,Americas,Caribbean,2025,19.78539649
+TTO,grad_stem,Male,Trinidad and Tobago,Americas,Caribbean,2025,66.09120521
+TTO,grad_stem,Total,Trinidad and Tobago,Americas,Caribbean,2025,40.4150341
+TUN,grad_ict,Female,Tunisia,Africa,Northern Africa,2025,13.53785
+TUN,grad_ict,Male,Tunisia,Africa,Northern Africa,2025,28.86973
+TUN,grad_ict,Total,Tunisia,Africa,Northern Africa,2025,18.47612
+TUN,grad_stem,Female,Tunisia,Africa,Northern Africa,2025,32.95341
+TUN,grad_stem,Male,Tunisia,Africa,Northern Africa,2025,56.96463
+TUN,grad_stem,Total,Tunisia,Africa,Northern Africa,2025,40.68721
+TUR,grad_ict,Female,Türkiye,Asia,Western Asia,2024,1.69307
+TUR,grad_ict,Male,Türkiye,Asia,Western Asia,2024,5.92251
+TUR,grad_ict,Total,Türkiye,Asia,Western Asia,2024,3.44093
+TUR,grad_stem,Female,Türkiye,Asia,Western Asia,2024,11.21845
+TUR,grad_stem,Male,Türkiye,Asia,Western Asia,2024,28.28499
+TUR,grad_stem,Total,Türkiye,Asia,Western Asia,2024,18.27137
+TZA,grad_ict,Female,Tanzania,Africa,Eastern Africa,2024,3.303836948
+TZA,grad_ict,Male,Tanzania,Africa,Eastern Africa,2024,5.790091895
+TZA,grad_ict,Total,Tanzania,Africa,Eastern Africa,2024,4.577140835
+TZA,grad_stem,Female,Tanzania,Africa,Eastern Africa,2024,9.084644955
+TZA,grad_stem,Male,Tanzania,Africa,Eastern Africa,2024,18.07849098
+TZA,grad_stem,Total,Tanzania,Africa,Eastern Africa,2024,13.69072895
+UKR,grad_ict,Female,Ukraine,Europe,Eastern Europe,2025,2.59375
+UKR,grad_ict,Male,Ukraine,Europe,Eastern Europe,2025,14.43752
+UKR,grad_ict,Total,Ukraine,Europe,Eastern Europe,2025,8.72488
+UKR,grad_stem,Female,Ukraine,Europe,Eastern Europe,2025,11.4867
+UKR,grad_stem,Male,Ukraine,Europe,Eastern Europe,2025,38.11341
+UKR,grad_stem,Total,Ukraine,Europe,Eastern Europe,2025,25.27046
+URY,grad_ict,Female,Uruguay,Americas,South America,2024,2.40069
+URY,grad_ict,Male,Uruguay,Americas,South America,2024,14.92427
+URY,grad_ict,Total,Uruguay,Americas,South America,2024,6.66206
+URY,grad_stem,Female,Uruguay,Americas,South America,2024,10.44108
+URY,grad_stem,Male,Uruguay,Americas,South America,2024,29.27595
+URY,grad_stem,Total,Uruguay,Americas,South America,2024,16.84998
+USA,grad_ict,Female,United States,Americas,Northern America,2024,3.36443
+USA,grad_ict,Male,United States,Americas,Northern America,2024,12.31818
+USA,grad_ict,Total,United States,Americas,Northern America,2024,6.97152
+USA,grad_stem,Female,United States,Americas,Northern America,2024,14.40253
+USA,grad_stem,Male,United States,Americas,Northern America,2024,34.13769
+USA,grad_stem,Total,United States,Americas,Northern America,2024,22.35302
+UZB,grad_ict,Female,Uzbekistan,Asia,Central Asia,2026,1.5858602
+UZB,grad_ict,Male,Uzbekistan,Asia,Central Asia,2026,4.925685594
+UZB,grad_ict,Total,Uzbekistan,Asia,Central Asia,2026,3.173138869
+UZB,grad_stem,Female,Uzbekistan,Asia,Central Asia,2026,17.07396806
+UZB,grad_stem,Male,Uzbekistan,Asia,Central Asia,2026,36.90775068
+UZB,grad_stem,Total,Uzbekistan,Asia,Central Asia,2026,26.50013152
+VGB,grad_ict,Female,British Virgin Islands,Americas,Caribbean,2022,12.5
+VGB,grad_ict,Male,British Virgin Islands,Americas,Caribbean,2022,4.36681
+VGB,grad_ict,Total,British Virgin Islands,Americas,Caribbean,2022,9.6124
+VGB,grad_stem,Female,British Virgin Islands,Americas,Caribbean,2023,25.68306
+VGB,grad_stem,Male,British Virgin Islands,Americas,Caribbean,2023,56.25
+VGB,grad_stem,Total,British Virgin Islands,Americas,Caribbean,2023,35.60886
+VNM,grad_ict,Female,Vietnam,Asia,South-eastern Asia,2016,1.009831845
+VNM,grad_ict,Male,Vietnam,Asia,South-eastern Asia,2016,3.278265046
+VNM,grad_ict,Total,Vietnam,Asia,South-eastern Asia,2016,2.056969101
+VNM,grad_stem,Female,Vietnam,Asia,South-eastern Asia,2016,15.37657592
+VNM,grad_stem,Male,Vietnam,Asia,South-eastern Asia,2016,31.18832063
+VNM,grad_stem,Total,Vietnam,Asia,South-eastern Asia,2016,22.67547586
+WSM,grad_ict,Female,Samoa,Oceania,Polynesia,2025,0.190114068
+WSM,grad_ict,Male,Samoa,Oceania,Polynesia,2025,0.392156863
+WSM,grad_ict,Total,Samoa,Oceania,Polynesia,2025,0.256081946
+WSM,grad_stem,Female,Samoa,Oceania,Polynesia,2025,5.133079848
+WSM,grad_stem,Male,Samoa,Oceania,Polynesia,2025,10.58823529
+WSM,grad_stem,Total,Samoa,Oceania,Polynesia,2025,6.914212548
+ZAF,grad_ict,Female,South Africa,Africa,Southern Africa,2024,2.55813
+ZAF,grad_ict,Male,South Africa,Africa,Southern Africa,2024,6.48819
+ZAF,grad_ict,Total,South Africa,Africa,Southern Africa,2024,3.89881
+ZAF,grad_stem,Female,South Africa,Africa,Southern Africa,2024,14.14116
+ZAF,grad_stem,Male,South Africa,Africa,Southern Africa,2024,26.65614
+ZAF,grad_stem,Total,South Africa,Africa,Southern Africa,2024,18.41044
+ZMB,grad_ict,Female,Zambia,Africa,Eastern Africa,2024,1.19103
+ZMB,grad_ict,Male,Zambia,Africa,Eastern Africa,2024,5.14101
+ZMB,grad_ict,Total,Zambia,Africa,Eastern Africa,2024,3.06311
+ZMB,grad_stem,Female,Zambia,Africa,Eastern Africa,2024,4.83028
+ZMB,grad_stem,Male,Zambia,Africa,Eastern Africa,2024,14.10106
+ZMB,grad_stem,Total,Zambia,Africa,Eastern Africa,2024,9.22413
+ZWE,grad_ict,Female,Zimbabwe,Africa,Eastern Africa,2024,1.56768164
+ZWE,grad_ict,Male,Zimbabwe,Africa,Eastern Africa,2024,3.474956822
+ZWE,grad_ict,Total,Zimbabwe,Africa,Eastern Africa,2024,2.370771155
+ZWE,grad_stem,Female,Zimbabwe,Africa,Eastern Africa,2024,15.49593006
+ZWE,grad_stem,Male,Zimbabwe,Africa,Eastern Africa,2024,35.19861831
+ZWE,grad_stem,Total,Zimbabwe,Africa,Eastern Africa,2024,23.79207028
